@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
@@ -8,7 +9,22 @@ import './Hero.css';
 
 const MotionLink = motion.create(Link);
 
+type PosterType = 'mobile' | 'laptop' | 'desktop';
+
+const getPosterType = (): PosterType => {
+  if (window.innerWidth <= 768) return 'mobile';
+  if (window.innerWidth <= 1536) return 'laptop';
+  return 'desktop';
+};
+
+const posters: Record<PosterType, string> = {
+  mobile: '/images/HomePage/hero/hero-poster_mob.webp',
+  laptop: '/images/HomePage/hero/hero-poster_laptop.webp',
+  desktop: '/images/HomePage/hero/hero-poster_desk.webp',
+};
+
 const Hero = () => {
+  const [posterType, setPosterType] = useState<PosterType>(getPosterType);
   const { t } = useTranslation();
 
   const { pathname } = useLocation();
@@ -26,15 +42,28 @@ const Hero = () => {
     t('hero.title3'),
   ];
 
+  useEffect(() => {
+    const handleResize = () => {
+      setPosterType(getPosterType());
+    };
+
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      window.removeEventListener('resize', handleResize);
+    };
+  }, []);
+
   return (
     <section className="hero relative h-[min(100vh,1080px)] overflow-hidden bg-black text-white">
-      <video className="hero-video" autoPlay loop muted playsInline>
-        <source
-          media="(max-width: 768px)"
-          src="/images/HomePage/hero/monte-carlo-vermouth.webm"
-          type="video/webm"
-        />
-
+      <video
+        className="hero-video"
+        poster={posters[posterType]}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="metadata">
         <source src="/images/HomePage/hero/monte-carlo-vermouth.mp4" type="video/mp4" />
       </video>
 
