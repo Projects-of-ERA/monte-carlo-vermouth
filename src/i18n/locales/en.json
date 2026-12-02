@@ -379,5 +379,17 @@
     "increaseQuantity": "Increase {{name}} quantity",
     "subtotal": "Subtotal:",
     "checkout": "Begin checkout"
+  },
+  "orderNow": {
+    "button": "Order Now"
+  },
+  "ageVerification": {
+    "title": "Are you of legal drinking age?",
+    "yes": "Yes",
+    "no": "No",
+    "description": "By clicking \"yes\", you confirm that you have reached the minimum legal age required in your country/region to visit this site, that you accept our <legal>Legal Information</legal> and <conditions>General conditions of use</conditions> and that you have read our <privacy>Privacy policy</privacy> & <cookies>Cookies policy</cookies>.",
+    "deniedTitle": "Access restricted",
+    "deniedDescription": "You must be of legal drinking age in your country or region to enter this website.",
+    "back": "Back"
   }
 }

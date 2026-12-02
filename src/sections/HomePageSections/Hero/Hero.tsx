@@ -2,8 +2,8 @@ import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
-
 import AnimatedText from '../../../components/AnimatedText/AnimatedText';
+import { useAgeVerification } from '../../../context/AgeVerificationContext';
 
 import './Hero.css';
 
@@ -24,6 +24,7 @@ const posters: Record<PosterType, string> = {
 };
 
 const Hero = () => {
+  const { isAgeVerified } = useAgeVerification();
   const [posterType, setPosterType] = useState<PosterType>(getPosterType);
   const { t } = useTranslation();
 
@@ -73,11 +74,11 @@ const Hero = () => {
         <div className="hero-content">
           <motion.h1
             className="hero-title font-serif"
-            initial={{ opacity: 0, y: 35 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, y: 45 }}
+            animate={isAgeVerified ? { opacity: 1, y: 0 } : { opacity: 0, y: 45 }}
             transition={{
-              duration: 1,
-              delay: 0.2,
+              duration: 3.5,
+              delay: isAgeVerified ? 0.2 : 0,
               ease: [0.22, 1, 0.36, 1],
             }}>
             {titleLines.map((line, index) => (
@@ -94,11 +95,11 @@ const Hero = () => {
           <MotionLink
             to={`${langPrefix}/products`}
             className="hero-shop-button"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={isAgeVerified ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{
-              duration: 0.8,
-              delay: 0.5,
+              duration: 3,
+              delay: isAgeVerified ? 1 : 0,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('hero.button')}</AnimatedText>

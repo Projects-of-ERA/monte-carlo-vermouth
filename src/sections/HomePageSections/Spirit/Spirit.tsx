@@ -22,11 +22,11 @@ const Spirit = () => {
             <div className="spirit-content-inner">
               <motion.h2
                 className="spirit-title font-serif"
-                initial={{ opacity: 0, y: 35 }}
+                initial={{ opacity: 0, y: 45 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.7 }}
                 transition={{
-                  duration: 0.9,
+                  duration: 3.5,
                   ease: [0.22, 1, 0.36, 1],
                 }}>
                 <span>
@@ -48,28 +48,27 @@ const Spirit = () => {
 
               <motion.p
                 className="spirit-text"
-                initial={{ opacity: 0, y: 25 }}
+                initial={{ opacity: 0, y: 45 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.7 }}
                 transition={{
-                  duration: 0.8,
-                  delay: 0.2,
+                  duration: 3,
+                  delay: 0.4,
                   ease: [0.22, 1, 0.36, 1],
                 }}>
                 <AnimatedText>
                   {t('spirit.description1')}
-                  <br />
-                  {t('spirit.description2')}
+                  {/* <br /> */} {t('spirit.description2')}
                 </AnimatedText>
               </motion.p>
 
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{
-                  duration: 0.8,
-                  delay: 0.3,
+                  duration: 3,
+                  delay: 0.6,
                   ease: [0.22, 1, 0.36, 1],
                 }}>
                 <Link to={`${langPrefix}/vermouth`} className="spirit-button">

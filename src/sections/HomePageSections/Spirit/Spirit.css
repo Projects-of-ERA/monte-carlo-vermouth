@@ -24,7 +24,7 @@
   display: flex;
   flex-direction: column;
   margin: 0;
-  font-size: 54px;
+  font-size: 60px;
   font-weight: 400;
   line-height: 1;
   text-align: center;
@@ -41,8 +41,11 @@
 
 .spirit-text {
   margin-top: 40px;
-  font-size: 18px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 470px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .spirit-button {
@@ -51,7 +54,7 @@
   align-items: center;
   justify-content: center;
   width: 194px;
-  padding: 7px 0px;
+  padding: 5px 0px;
   margin-top: 30px;
   margin-left: auto;
   margin-right: auto;
@@ -100,7 +103,7 @@
 }
 
 .spirit-image {
-  min-height: 700px;
+  max-height: 860px;
   overflow: hidden;
 }
 
@@ -122,12 +125,14 @@
   }
 
   .spirit-text {
-    font-size: 16px;
+    font-size: 15px;
+    line-height: 1.45;
+    max-width: 400px;
   }
 
   .spirit-button {
     width: 185px;
-    font-size: 15px;
+    font-size: 14px;
   }
 }
 

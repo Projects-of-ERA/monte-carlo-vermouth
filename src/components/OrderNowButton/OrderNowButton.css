@@ -1,0 +1,65 @@
+.order-now-button {
+  position: fixed;
+  border-radius: 30px 0 0 30px;
+  right: 20px;
+  bottom: 25px;
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  /* min-height: 44px; */
+  padding: 6px 12px 6px 6px;
+  background-color: var(--color-primary-blue);
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.order-now-button:hover {
+  background-color: #294a79;
+}
+
+.order-now-icon {
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.order-now-text {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .order-now-button {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .order-now-button {
+    right: 15px;
+    bottom: 15px;
+    min-height: 40px;
+    gap: 8px;
+    padding: 5px 12px 5px 6px;
+    font-size: 11px;
+  }
+
+  .order-now-icon {
+    width: 32px;
+    height: 32px;
+  }
+}

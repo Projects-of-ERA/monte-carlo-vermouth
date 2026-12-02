@@ -598,5 +598,17 @@
     "increaseQuantity": "Augmenter la quantité de {{name}}",
     "subtotal": "Sous-total :",
     "checkout": "Passer commande"
+  },
+  "orderNow": {
+    "button": "Commander"
+  },
+  "ageVerification": {
+    "title": "Avez-vous l'âge légal pour consommer de l'alcool ?",
+    "yes": "Oui",
+    "no": "Non",
+    "description": "En cliquant sur « oui », vous confirmez avoir atteint l'âge légal minimum requis dans votre pays/région pour visiter ce site, accepter nos <legal>Informations légales</legal> et nos <conditions>Conditions générales d'utilisation</conditions>, et avoir pris connaissance de notre <privacy>Politique de confidentialité</privacy> et de notre <cookies>Politique relative aux cookies</cookies>.",
+    "deniedTitle": "Accès restreint",
+    "deniedDescription": "Vous devez avoir atteint l'âge légal pour consommer de l'alcool dans votre pays ou région pour accéder à ce site.",
+    "back": "Retour"
   }
 }

@@ -136,11 +136,16 @@
   }
 
   .varietals-heading {
-    font-size: 44px;
+    font-size: 42px;
   }
 
   .varietals-grid {
+    grid-template-columns: repeat(2, minmax(0, 470px));
     gap: 60px;
+  }
+
+  .varietals-image-wrapper {
+    aspect-ratio: 4 / 4.9;
   }
 
   .varietals-title h3 {
@@ -168,7 +173,7 @@
   }
 
   .varietals-grid {
-    grid-template-columns: minmax(0, 520px);
+    grid-template-columns: minmax(0, 470px);
     gap: 50px;
   }
 

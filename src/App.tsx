@@ -12,37 +12,46 @@ import NewsPage from './pages/NewsPage/NewsPage';
 import ProductsDetailPage from './pages/ProductsDetailPage/ProductsDetailPage';
 import NewsDetailPage from './pages/NewsDetailPage/NewsDetailPage';
 
+import OrderNowButton from './components/OrderNowButton/OrderNowButton';
 import CartDrawer from './components/Cart/CartDrawer';
+import AgeVerification from './components/AgeVerification/AgeVerification';
+import { AgeVerificationProvider } from './context/AgeVerificationContext';
 
 const languages = ['', '/fr', '/es'];
 
 function App() {
   return (
     <div className="site-wrapper">
-      <ScrollToTop />
+      <AgeVerificationProvider>
+        <ScrollToTop />
 
-      <Header />
+        <Header />
 
-      <Routes>
-        {languages.map((prefix) => (
-          <Route key={prefix} path={prefix || '/'}>
-            <Route index element={<HomePage />} />
-            <Route path="story" element={<StoryPage />} />
-            <Route path="vermouth" element={<VermouthPage />} />
-            <Route path="mixology" element={<MixologyPage />} />
-            <Route path="products" element={<ProductsPage />} />
-            <Route path="products/:productSlug" element={<ProductsDetailPage />} />
-            <Route path="news" element={<NewsPage />} />
-            <Route path="news/:newsId" element={<NewsDetailPage />} />
-          </Route>
-        ))}
+        <Routes>
+          {languages.map((prefix) => (
+            <Route key={prefix} path={prefix || '/'}>
+              <Route index element={<HomePage />} />
+              <Route path="story" element={<StoryPage />} />
+              <Route path="vermouth" element={<VermouthPage />} />
+              <Route path="mixology" element={<MixologyPage />} />
+              <Route path="products" element={<ProductsPage />} />
+              <Route path="products/:productSlug" element={<ProductsDetailPage />} />
+              <Route path="news" element={<NewsPage />} />
+              <Route path="news/:newsId" element={<NewsDetailPage />} />
+            </Route>
+          ))}
 
-        <Route path="*" element={<h1>404 — Page Not Found</h1>} />
-      </Routes>
+          <Route path="*" element={<h1>404 — Page Not Found</h1>} />
+        </Routes>
 
-      <Footer />
+        <Footer />
 
-      <CartDrawer />
+        <OrderNowButton />
+
+        <AgeVerification />
+
+        <CartDrawer />
+      </AgeVerificationProvider>
     </div>
   );
 }
