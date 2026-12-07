@@ -23,11 +23,11 @@ const Craftsmanship = () => {
           <div className="craftsmanship-intro-content">
             <motion.p
               className="craftsmanship-eyebrow"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.8,
+                duration: 2.8,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <AnimatedText>{t('craftsmanship.eyebrow')}</AnimatedText>
@@ -35,12 +35,12 @@ const Craftsmanship = () => {
 
             <motion.h2
               className="craftsmanship-title font-serif"
-              initial={{ opacity: 0, y: 35 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.9,
-                delay: 0.15,
+                duration: 3,
+                delay: 0.5,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <span>
@@ -60,24 +60,24 @@ const Craftsmanship = () => {
 
             <motion.p
               className="craftsmanship-description"
-              initial={{ opacity: 0, y: 25 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.8,
-                delay: 0.3,
+                duration: 3,
+                delay: 0.5,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <AnimatedText>{t('craftsmanship.description')}</AnimatedText>
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.8,
-                delay: 0.45,
+                duration: 3,
+                delay: 1,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <Link to={`${langPrefix}/mixology`} className="craftsmanship-button">
@@ -93,9 +93,9 @@ const Craftsmanship = () => {
         <motion.div
           initial={{ opacity: 0, y: 45 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.15 }}
+          viewport={{ once: true, amount: 0.25 }}
           transition={{
-            duration: 1,
+            duration: 2.5,
             ease: [0.22, 1, 0.36, 1],
           }}>
           <CraftsmanshipSlider />

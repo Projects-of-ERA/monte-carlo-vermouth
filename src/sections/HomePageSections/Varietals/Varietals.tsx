@@ -21,11 +21,11 @@ const Varietals = () => {
       <div className="mx-auto max-w-8xl px-4 lg:px-8">
         <motion.h2
           className="varietals-heading font-serif"
-          initial={{ opacity: 0, y: 35 }}
+          initial={{ opacity: 0, y: 45 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.5 }}
           transition={{
-            duration: 0.9,
+            duration: 3.5,
             ease: [0.22, 1, 0.36, 1],
           }}>
           <AnimatedText>{t('varietals.title')}</AnimatedText>
@@ -45,8 +45,8 @@ const Varietals = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{
-                  duration: 0.9,
-                  delay: index * 0.15,
+                  duration: 3,
+                  delay: index * 0.4,
                   ease: [0.22, 1, 0.36, 1],
                 }}>
                 {/* IMAGE */}

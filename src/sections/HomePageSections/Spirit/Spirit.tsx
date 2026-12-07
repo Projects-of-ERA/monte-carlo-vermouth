@@ -68,7 +68,7 @@ const Spirit = () => {
                 viewport={{ once: true }}
                 transition={{
                   duration: 3,
-                  delay: 0.6,
+                  delay: 1,
                   ease: [0.22, 1, 0.36, 1],
                 }}>
                 <Link to={`${langPrefix}/vermouth`} className="spirit-button">

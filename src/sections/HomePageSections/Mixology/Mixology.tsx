@@ -17,11 +17,11 @@ const Mixology = () => {
           <div className="mixology-intro-grid">
             <motion.h2
               className="mixology-title font-serif"
-              initial={{ opacity: 0, y: 35 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{
-                duration: 0.9,
+                duration: 3,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <span className="mixology-title-elegant">
@@ -35,12 +35,12 @@ const Mixology = () => {
 
             <motion.p
               className="mixology-description"
-              initial={{ opacity: 0, y: 25 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{
-                duration: 0.8,
-                delay: 0.2,
+                duration: 3,
+                delay: 1,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <AnimatedText>
@@ -61,9 +61,9 @@ const Mixology = () => {
           className="mixology-feature-image"
           initial={{ scale: 1.08 }}
           whileInView={{ scale: 1 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.3 }}
           transition={{
-            duration: 1.6,
+            duration: 2.5,
             ease: [0.22, 1, 0.36, 1],
           }}
         />
@@ -74,12 +74,12 @@ const Mixology = () => {
         <div className="mixology-feature-content">
           <motion.h3
             className="mixology-feature-title font-serif"
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.4 }}
             transition={{
-              duration: 1,
-              delay: 0.25,
+              duration: 3,
+              delay: 1,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <span>
@@ -105,9 +105,9 @@ const Mixology = () => {
       <motion.div
         initial={{ opacity: 0, y: 45 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.5 }}
         transition={{
-          duration: 1,
+          duration: 2.5,
           ease: [0.22, 1, 0.36, 1],
         }}>
         <MixologyQuotes />

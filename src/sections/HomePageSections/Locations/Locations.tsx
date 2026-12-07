@@ -20,11 +20,11 @@ const Locations = () => {
           <div className="locations-copy">
             <motion.h2
               className="locations-title font-serif"
-              initial={{ opacity: 0, y: 35 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{
-                duration: 0.9,
+                duration: 3,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <span>
@@ -54,10 +54,10 @@ const Locations = () => {
             className="locations-map-wrapper"
             initial={{ opacity: 0, x: 35 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 1.1,
-              delay: 0.2,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <MapContainer center={[43.7384, 7.4246]} zoom={14} className="locations-map">
