@@ -1,3 +1,4 @@
+import { Link, useLocation } from 'react-router-dom';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
 
@@ -34,6 +35,11 @@ const cocktails = [
 ];
 
 const CraftsmanshipSlider = () => {
+  const { pathname } = useLocation();
+
+  const language = pathname.split('/')[1];
+  const langPrefix = language === 'fr' || language === 'es' ? `/${language}` : '';
+
   return (
     <div className="craftsmanship-slider">
       <Swiper
@@ -55,13 +61,13 @@ const CraftsmanshipSlider = () => {
         }}>
         {cocktails.map((cocktail) => (
           <SwiperSlide key={cocktail.id}>
-            <article className="cocktail-card">
+            <Link to={`${langPrefix}/mixology#${cocktail.id}`} className="cocktail-card">
               <div className="cocktail-image-wrapper">
                 <img src={cocktail.image} alt={cocktail.title} className="cocktail-image" />
               </div>
 
               <h3 className="cocktail-title">{cocktail.title}</h3>
-            </article>
+            </Link>
           </SwiperSlide>
         ))}
       </Swiper>

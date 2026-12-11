@@ -21,11 +21,11 @@ const ProductsFinal = () => {
           {/* EYEBROW */}
           <motion.p
             className="products-final-eyebrow"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.8,
+              duration: 3,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('productsFinal.eyebrow')}</AnimatedText>
@@ -34,12 +34,12 @@ const ProductsFinal = () => {
           {/* TITLE */}
           <motion.h2
             className="products-final-title font-serif"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.9,
-              delay: 0.15,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('productsFinal.title')}</AnimatedText>
@@ -48,12 +48,12 @@ const ProductsFinal = () => {
           {/* DESCRIPTION */}
           <motion.p
             className="products-final-description"
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.8,
-              delay: 0.3,
+              duration: 3,
+              delay: 1,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('productsFinal.description')}</AnimatedText>
@@ -61,12 +61,12 @@ const ProductsFinal = () => {
 
           {/* BUTTON */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.8,
-              delay: 0.45,
+              duration: 3,
+              delay: 1.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <Link to={`${langPrefix}/mixology`} className="products-final-button">

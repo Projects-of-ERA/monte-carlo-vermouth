@@ -43,7 +43,7 @@ const Varietals = () => {
                 aria-label={`${varietal.name} ${t(varietal.typeKey)}`}
                 initial={{ opacity: 0, y: 45 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.15 }}
+                viewport={{ once: true, amount: 0.4 }}
                 transition={{
                   duration: 3,
                   delay: index * 0.4,

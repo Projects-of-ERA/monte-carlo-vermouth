@@ -72,13 +72,13 @@
 .vermouth-tasting-text {
   max-width: 800px;
   margin: 0 auto;
-  padding: 40px;
+  padding: 30px 40px;
   color: #ffff;
 }
 
 /* DESCRIPTION */
 .vermouth-tasting-description {
-  margin: 0 0 35px;
+  margin-bottom: 25px;
   font-size: 18px;
   font-weight: 400;
   line-height: 1.6;
@@ -88,7 +88,7 @@
 .vermouth-tasting-details {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 20px;
 }
 
 .vermouth-tasting-detail h3 {
@@ -109,20 +109,26 @@
 
 /* <= 1536px */
 @media (max-width: 1536px) {
+  .vermouth-tasting-text {
+    max-width: 760px;
+  }
+
   .vermouth-tasting-title {
-    font-size: 60px;
+    font-size: 54px;
   }
 
   .vermouth-tasting-subtitle {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .vermouth-tasting-description {
-    font-size: 16px;
+    font-size: 15px;
+    line-height: 1.45;
   }
 
   .vermouth-tasting-detail p {
     font-size: 15px;
+    line-height: 1.45;
   }
 }
 

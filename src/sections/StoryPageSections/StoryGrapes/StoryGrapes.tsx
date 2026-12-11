@@ -13,11 +13,12 @@ const StoryGrapes = () => {
       {/* LEFT IMAGE */}
       <motion.div
         className="story-grapes-image-wrapper"
-        initial={{ opacity: 0, x: -35 }}
+        initial={{ opacity: 0, x: -45 }}
         whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.4 }}
         transition={{
-          duration: 1.1,
+          duration: 3,
+          delay: 0.2,
           ease: [0.22, 1, 0.36, 1],
         }}>
         <img
@@ -32,12 +33,12 @@ const StoryGrapes = () => {
       <div className="story-grapes-content">
         <motion.h2
           className="story-grapes-title font-serif"
-          initial={{ opacity: 0, y: 35 }}
+          initial={{ opacity: 0, y: 45 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.4 }}
           transition={{
-            duration: 0.9,
-            delay: 0.1,
+            duration: 3.5,
+            delay: 0.2,
             ease: [0.22, 1, 0.36, 1],
           }}>
           <span>
@@ -61,12 +62,12 @@ const StoryGrapes = () => {
 
         <motion.p
           className="story-grapes-text"
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 45 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.5 }}
           transition={{
-            duration: 0.8,
-            delay: 0.3,
+            duration: 3,
+            delay: 1,
             ease: [0.22, 1, 0.36, 1],
           }}>
           <AnimatedText>{t('storyGrapes.description')}</AnimatedText>
@@ -76,12 +77,12 @@ const StoryGrapes = () => {
       {/* RIGHT IMAGE */}
       <motion.div
         className="story-grapes-image-wrapper"
-        initial={{ opacity: 0, x: 35 }}
+        initial={{ opacity: 0, x: 45 }}
         whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.4 }}
         transition={{
-          duration: 1.1,
-          delay: 0.15,
+          duration: 3,
+          delay: 0.2,
           ease: [0.22, 1, 0.36, 1],
         }}>
         <img

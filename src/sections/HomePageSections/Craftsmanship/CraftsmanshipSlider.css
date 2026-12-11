@@ -3,8 +3,11 @@
 }
 
 .cocktail-card {
+  display: block;
   width: 100%;
   cursor: pointer;
+  color: inherit;
+  text-decoration: none;
 }
 
 .cocktail-image-wrapper {

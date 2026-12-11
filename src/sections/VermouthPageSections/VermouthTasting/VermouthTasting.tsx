@@ -33,11 +33,11 @@ const VermouthTasting = () => {
         <div className="mx-auto max-w-8xl px-4 lg:px-8">
           <motion.h2
             className="vermouth-tasting-title font-serif"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.4 }}
             transition={{
-              duration: 0.9,
+              duration: 3,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <span>
@@ -53,12 +53,12 @@ const VermouthTasting = () => {
 
           <motion.p
             className="vermouth-tasting-subtitle"
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.8,
-              delay: 0.2,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('vermouthTasting.subtitle')}</AnimatedText>
@@ -77,9 +77,10 @@ const VermouthTasting = () => {
             loading="lazy"
             initial={{ scale: 1.08 }}
             whileInView={{ scale: 1 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.4 }}
             transition={{
-              duration: 1.6,
+              duration: 2.5,
+              delay: 0.4,
               ease: [0.22, 1, 0.36, 1],
             }}
           />
@@ -92,12 +93,12 @@ const VermouthTasting = () => {
           <div className="vermouth-tasting-text">
             <motion.p
               className="vermouth-tasting-description"
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.9,
-                delay: 0.15,
+                duration: 3,
+                delay: 1,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <AnimatedText>{t('vermouthTasting.description')}</AnimatedText>
@@ -108,12 +109,12 @@ const VermouthTasting = () => {
                 <motion.div
                   key={detail.id}
                   className="vermouth-tasting-detail"
-                  initial={{ opacity: 0, y: 25 }}
+                  initial={{ opacity: 0, y: 45 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
+                  viewport={{ once: true, amount: 0.4 }}
                   transition={{
-                    duration: 0.8,
-                    delay: index * 0.15 + 0.1,
+                    duration: 3,
+                    delay: index * 0.2 + 0.8,
                     ease: [0.22, 1, 0.36, 1],
                   }}>
                   <h3>

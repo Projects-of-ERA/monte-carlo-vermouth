@@ -34,10 +34,10 @@ const NewsHero = () => {
       <div className="news-hero-content mx-auto max-w-8xl px-4 lg:px-8">
         <motion.h1
           className="news-hero-title font-serif"
-          initial={{ opacity: 0, y: 35 }}
+          initial={{ opacity: 0, y: 45 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{
-            duration: 1,
+            duration: 3.5,
             delay: 0.2,
             ease: [0.22, 1, 0.36, 1],
           }}>

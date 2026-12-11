@@ -22,55 +22,13 @@
   line-height: 0.95;
 }
 
-.mixology-drinks-title span {
+.mixology-drinks-title > span {
   display: block;
 }
 
 .mixology-drinks-title em {
   font-weight: 400;
   text-transform: none;
-}
-
-/* SMALL DESKTOP */
-@media (max-width: 1536px) {
-  .mixology-drinks {
-    padding: 50px 0;
-  }
-
-  .mixology-drinks-title {
-    font-size: 42px;
-  }
-}
-
-/* TABLET */
-@media (max-width: 1024px) {
-  .mixology-drinks {
-    padding: 40px 0;
-  }
-
-  .mixology-drinks-header {
-    margin-bottom: 30px;
-  }
-
-  .mixology-drinks-title {
-    font-size: 42px;
-  }
-}
-
-/* MOBILE */
-@media (max-width: 640px) {
-  .mixology-drinks {
-    padding: 30px 0;
-  }
-
-  .mixology-drinks-header {
-    margin-bottom: 25px;
-  }
-
-  .mixology-drinks-title {
-    font-size: 28px;
-    line-height: 1;
-  }
 }
 
 /* DRINKS LIST */
@@ -83,67 +41,18 @@
 /* DRINK ITEM */
 .mixology-drink {
   border-top: 1px solid var(--color-primary-blue);
-}
-
-/* TOGGLE */
-.mixology-drink-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  width: 100%;
-  padding: 20px 0px;
-
-  border: 0;
-  background: transparent;
-  color: inherit;
-
-  text-align: left;
-  cursor: pointer;
-}
-
-/* REVERSED TOGGLE */
-.mixology-drink.is-reversed .mixology-drink-toggle {
-  flex-direction: row-reverse;
+  scroll-margin-top: 100px;
 }
 
 /* DRINK NAME */
 .mixology-drink-name {
+  margin: 0;
+  padding: 20px 0;
+
   font-size: 42px;
   font-weight: 400;
   line-height: 1.1;
   text-transform: uppercase;
-}
-
-/* CHEVRON */
-.mixology-drink-chevron {
-  width: 28px;
-  height: 28px;
-  flex-shrink: 0;
-  fill: currentColor;
-
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.mixology-drink.is-open .mixology-drink-chevron {
-  transform: rotate(180deg);
-}
-
-/* EXPANDABLE PANEL */
-.mixology-drink-panel {
-  display: grid;
-  grid-template-rows: 0fr;
-
-  transition: grid-template-rows 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.mixology-drink.is-open .mixology-drink-panel {
-  grid-template-rows: 1fr;
-}
-
-.mixology-drink-panel-inner {
-  min-height: 0;
-  overflow: hidden;
 }
 
 /* CONTENT GRID */
@@ -152,7 +61,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   gap: 60px;
-  padding: 0px 40px;
+  padding: 0 40px;
 }
 
 /* REVERSED CONTENT */
@@ -230,8 +139,16 @@
 
 /* <= 1536px */
 @media (max-width: 1536px) {
-  .mixology-drink-toggle {
-    padding: 25px 15px;
+  .mixology-drinks {
+    padding: 50px 0;
+  }
+
+  .mixology-drinks-title {
+    font-size: 42px;
+  }
+
+  .mixology-drink {
+    scroll-margin-top: 90px;
   }
 
   .mixology-drink-name {
@@ -244,15 +161,24 @@
 
   .mixology-drink-content {
     gap: 20px;
-    font-size: 16px;
-    line-height: 1.4;
+    font-size: 15px;
+    line-height: 1.45;
+    max-width: 610px;
   }
 }
 
 /* <= 1024px */
 @media (max-width: 1024px) {
-  .mixology-drink-toggle {
-    padding: 20px 10px;
+  .mixology-drinks {
+    padding: 40px 0;
+  }
+
+  .mixology-drinks-header {
+    margin-bottom: 30px;
+  }
+
+  .mixology-drink {
+    scroll-margin-top: 100px;
   }
 
   .mixology-drink-name {
@@ -286,17 +212,25 @@
 
 /* <= 640px */
 @media (max-width: 640px) {
-  .mixology-drink-toggle {
-    padding: 18px 0;
+  .mixology-drinks {
+    padding: 30px 0;
+  }
+
+  .mixology-drinks-header {
+    margin-bottom: 25px;
+  }
+
+  .mixology-drinks-title {
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  .mixology-drink {
+    scroll-margin-top: 80px;
   }
 
   .mixology-drink-name {
     font-size: 24px;
-  }
-
-  .mixology-drink-chevron {
-    width: 24px;
-    height: 24px;
   }
 
   .mixology-drink-grid {

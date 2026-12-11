@@ -34,11 +34,11 @@ const VermouthBottle = () => {
         <div className="vermouth-bottle-header">
           <motion.h2
             className="vermouth-bottle-title font-serif"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{
-              duration: 0.9,
+              duration: 3.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <span>
@@ -61,12 +61,12 @@ const VermouthBottle = () => {
           <div className="vermouth-bottle-content">
             <motion.div
               className="vermouth-bottle-text"
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.9,
-                delay: 0.1,
+                duration: 3,
+                delay: 0.4,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <p className="vermouth-bottle-intro">
@@ -103,12 +103,12 @@ const VermouthBottle = () => {
                   className={`vermouth-bottle-detail-image ${
                     'isWide' in detail && detail.isWide ? 'vermouth-bottle-detail-wide' : ''
                   }`}
-                  initial={{ opacity: 0, y: 30 }}
+                  initial={{ opacity: 0, y: 45 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
+                  viewport={{ once: true, amount: 0.4 }}
                   transition={{
-                    duration: 0.8,
-                    delay: index * 0.1,
+                    duration: 2.5,
+                    delay: index * 0.2,
                     ease: [0.22, 1, 0.36, 1],
                   }}>
                   <img src={detail.src} alt={detail.alt} loading="lazy" />
@@ -122,10 +122,10 @@ const VermouthBottle = () => {
             className="vermouth-bottle-image-wrapper"
             initial={{ opacity: 0, y: 40, scale: 0.95 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.4 }}
             transition={{
-              duration: 1.2,
-              delay: 0.15,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img

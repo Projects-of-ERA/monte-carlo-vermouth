@@ -16,7 +16,7 @@
 /* SUBTITLE */
 .story-final-subtitle {
   margin-bottom: 20px;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 600;
   letter-spacing: 0.15rem;
 }
@@ -46,7 +46,7 @@
   justify-content: center;
   width: fit-content;
   min-width: 260px;
-  padding: 7px 20px;
+  padding: 5px 20px;
   margin-top: 25px;
   border: 2px solid var(--color-primary-blue);
   color: var(--color-primary-blue);
@@ -105,8 +105,13 @@
   }
 
   .story-final-description {
-    font-size: 16px;
-    max-width: 510px;
+    font-size: 15px;
+    line-height: 1.45;
+    max-width: 485px;
+  }
+
+  .story-final-button {
+    font-size: 14px;
   }
 }
 

@@ -15,11 +15,11 @@ const StoryBotanicals = () => {
         <div className="story-botanicals-header">
           <motion.h2
             className="story-botanicals-title font-serif"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.9,
+              duration: 3.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <span>
@@ -35,12 +35,12 @@ const StoryBotanicals = () => {
 
           <motion.p
             className="story-botanicals-subtitle"
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{
-              duration: 0.8,
-              delay: 0.1,
+              duration: 3,
+              delay: 1,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <AnimatedText>{t('storyBotanicals.subtitle')}</AnimatedText>
@@ -53,48 +53,44 @@ const StoryBotanicals = () => {
             {/* LEFT — TEXT */}
             <motion.div
               className="story-botanicals-text"
-              initial={{ opacity: 0, x: -35 }}
+              initial={{ opacity: 0, x: -45 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 0.9,
+                duration: 3,
+                delay: 0.4,
                 ease: [0.22, 1, 0.36, 1],
               }}>
-              {/* FIRST PART */}
-              <div className="story-botanicals-text-part">
-                <p>
-                  <AnimatedText>{t('storyBotanicals.description1')}</AnimatedText>
-                </p>
+              <p>
+                <AnimatedText>{t('storyBotanicals.description1')}</AnimatedText>
+              </p>
 
-                <p>
-                  <AnimatedText>{t('storyBotanicals.description2')}</AnimatedText>
-                </p>
-              </div>
+              <p>
+                <AnimatedText>{t('storyBotanicals.description2')}</AnimatedText>
+              </p>
 
-              {/* SECOND PART */}
-              <div className="story-botanicals-text-part">
-                <p>
-                  <AnimatedText>{t('storyBotanicals.description3')}</AnimatedText>
-                </p>
+              <p>
+                <AnimatedText>{t('storyBotanicals.description3')}</AnimatedText>
+              </p>
 
-                <p>
-                  <AnimatedText>{t('storyBotanicals.description4')}</AnimatedText>
-                </p>
+              <p>
+                <AnimatedText>{t('storyBotanicals.description4')}</AnimatedText>
+              </p>
 
-                <p>
-                  <AnimatedText>{t('storyBotanicals.description5')}</AnimatedText>
-                </p>
-              </div>
+              <p>
+                <AnimatedText>{t('storyBotanicals.description5')}</AnimatedText>
+              </p>
             </motion.div>
 
             {/* RIGHT — IMAGE */}
             <motion.div
               className="story-botanicals-image-wrapper"
-              initial={{ opacity: 0, x: 35 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              initial={{ opacity: 0, x: 35, scale: 0.95 }}
+              whileInView={{ opacity: 1, x: 0, scale: 1 }}
+              viewport={{ once: true, amount: 0.4 }}
               transition={{
-                duration: 1,
+                duration: 3,
+                delay: 0.4,
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <img
@@ -112,11 +108,12 @@ const StoryBotanicals = () => {
           {/* FIRST PART */}
           <motion.div
             className="story-botanicals-text"
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
+            viewport={{ once: true, amount: 0.25 }}
             transition={{
-              duration: 0.9,
+              duration: 3,
+              delay: 1,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <div className="story-botanicals-text-part">
@@ -133,11 +130,12 @@ const StoryBotanicals = () => {
           {/* IMAGE */}
           <motion.div
             className="story-botanicals-image-wrapper"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 45 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
+            viewport={{ once: true, amount: 0.25 }}
             transition={{
-              duration: 1,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
@@ -151,11 +149,12 @@ const StoryBotanicals = () => {
           {/* SECOND PART */}
           <motion.div
             className="story-botanicals-text"
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
+            viewport={{ once: true, amount: 0.25 }}
             transition={{
-              duration: 0.9,
+              duration: 3,
+              delay: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}>
             <div className="story-botanicals-text-part">
