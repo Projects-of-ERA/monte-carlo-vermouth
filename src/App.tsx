@@ -11,6 +11,8 @@ import ProductsPage from './pages/ProductsPage/ProductsPage';
 import NewsPage from './pages/NewsPage/NewsPage';
 import ProductsDetailPage from './pages/ProductsDetailPage/ProductsDetailPage';
 import NewsDetailPage from './pages/NewsDetailPage/NewsDetailPage';
+import LegalPage from './pages/LegalPage/LegalPage';
+import SEO from './components/SEO/SEO';
 
 import OrderNowButton from './components/OrderNowButton/OrderNowButton';
 import CartDrawer from './components/Cart/CartDrawer';
@@ -24,6 +26,7 @@ function App() {
     <div className="site-wrapper">
       <AgeVerificationProvider>
         <ScrollToTop />
+        <SEO />
 
         <Header />
 
@@ -38,6 +41,10 @@ function App() {
               <Route path="products/:productSlug" element={<ProductsDetailPage />} />
               <Route path="news" element={<NewsPage />} />
               <Route path="news/:newsId" element={<NewsDetailPage />} />
+              <Route path="legal-notice" element={<LegalPage page="legalNotice" />} />
+              <Route path="terms-and-conditions" element={<LegalPage page="terms" />} />
+              <Route path="privacy-policy" element={<LegalPage page="privacy" />} />
+              <Route path="cookies-policy" element={<LegalPage page="cookies" />} />
             </Route>
           ))}
 

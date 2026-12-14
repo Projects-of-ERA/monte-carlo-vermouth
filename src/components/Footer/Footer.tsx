@@ -90,29 +90,29 @@ const Footer = () => {
               <AnimatedText>{t('footer.legalMenu')}</AnimatedText>
             </h3>
 
-            <a href="#" onClick={(event) => event.preventDefault()}>
+            <Link to={`${langPrefix}/terms-and-conditions`}>
               <span>
                 <AnimatedText>{t('footer.terms')}</AnimatedText>
               </span>
-            </a>
+            </Link>
 
-            <a href="#" onClick={(event) => event.preventDefault()}>
-              <span>
-                <AnimatedText>{t('footer.cookies')}</AnimatedText>
-              </span>
-            </a>
-
-            <a href="#" onClick={(event) => event.preventDefault()}>
+            <Link to={`${langPrefix}/legal-notice`}>
               <span>
                 <AnimatedText>{t('footer.legalNotice')}</AnimatedText>
               </span>
-            </a>
+            </Link>
 
-            <a href="#" onClick={(event) => event.preventDefault()}>
+            <Link to={`${langPrefix}/cookies-policy`}>
+              <span>
+                <AnimatedText>{t('footer.cookies')}</AnimatedText>
+              </span>
+            </Link>
+
+            <Link to={`${langPrefix}/privacy-policy`}>
               <span>
                 <AnimatedText>{t('footer.privacy')}</AnimatedText>
               </span>
-            </a>
+            </Link>
           </div>
 
           {/* CONTACT */}

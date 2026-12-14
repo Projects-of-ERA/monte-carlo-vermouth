@@ -164,7 +164,7 @@
     "social": "Réseaux sociaux",
     "legalMenu": "Informations légales",
     "terms": "Conditions générales de vente",
-    "cookies": "Politique relative aux cookies",
+    "cookies": "Politique des cookies",
     "legalNotice": "Mentions légales",
     "privacy": "Politique de confidentialité",
     "contact": "Contact",
@@ -610,5 +610,1201 @@
     "deniedTitle": "Accès restreint",
     "deniedDescription": "Vous devez avoir atteint l'âge légal pour consommer de l'alcool dans votre pays ou région pour accéder à ce site.",
     "back": "Retour"
+  },
+
+  "legalPages": {
+    "legalNotice": {
+      "title": "Mentions légales",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "INFORMATIONS LÉGALES ET CONDITIONS GÉNÉRALES D’UTILISATION"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les présentes conditions d’utilisation s’appliquent à tous les utilisateurs du site officiel <site>https://montecarlovermouth.com/</site>."
+        },
+        {
+          "type": "paragraph",
+          "text": "En poursuivant votre navigation sur ce site, vous acceptez sans réserve les dispositions et conditions d’utilisation ci-après. Si vous ne les acceptez pas, veuillez quitter le site dès maintenant. La version des présentes conditions d’utilisation actuellement en ligne est la seule opposable pendant toute la durée d’utilisation du site et jusqu’à son remplacement par une nouvelle version."
+        },
+        {
+          "type": "subheading",
+          "text": "1. MENTIONS LÉGALES"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le site internet <site>https://montecarlovermouth.com/</site> (ci-après le « site ») est édité par Maison Eugène René, société par actions simplifiée (ci-après l’« éditeur »), au capital de 1 500 euros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dont le siège social est situé au 11 Avenue du 8 Septembre 1944, 21200 Beaune, France."
+        },
+        {
+          "type": "paragraph",
+          "text": "Immatriculée sous le numéro 903 883 676 R.C.S. Dijon."
+        },
+        {
+          "type": "paragraph",
+          "text": "TVA : FR 35903883676"
+        },
+        {
+          "type": "paragraph",
+          "text": "Autorisation délivrée par la Ville de Beaune, Service réglementation, 8 rue de l’Hôtel de Ville, 21205 Beaune Cedex."
+        },
+        {
+          "type": "paragraph",
+          "text": "Téléphone : +33 6 37 17 73 57"
+        },
+        {
+          "type": "paragraph",
+          "text": "E-mail : info@montecarlovermouth.com"
+        },
+        {
+          "type": "subheading",
+          "text": "DIRECTEUR DE LA PUBLICATION DU SITE"
+        },
+        {
+          "type": "paragraph",
+          "text": "M. Edouard EME, en sa qualité de représentant légal de la société Maison Eugène René."
+        },
+        {
+          "type": "subheading",
+          "text": "HÉBERGEMENT DU SITE"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Ce site est hébergé par</strong> : OVH sas – 2 rue Kellermann – 59100 Roubaix – France."
+        },
+        {
+          "type": "subheading",
+          "text": "2. ÂGE ET ACCÈS AU SITE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour accéder au site, vous devez avoir atteint l’âge légal minimum pour la consommation et/ou l’achat d’alcool (le plus élevé des deux), conformément à la législation en vigueur dans votre lieu de résidence. Si vous ne remplissez pas cette condition, veuillez quitter le site dès maintenant. En l’absence d’une telle législation dans votre lieu de résidence, vous devez être âgé d’au moins 21 ans pour accéder au site."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’accès à <site>https://montecarlovermouth.com/</site> est gratuit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les équipements (ordinateur, logiciels, moyens de télécommunication, etc.) permettant l’accès au site relèvent de la responsabilité exclusive de l’utilisateur, de même que les frais de télécommunication occasionnés par leur utilisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’accès au site et son utilisation sont strictement réservés à un usage personnel. Vous vous engagez à ne pas utiliser ce site ni les informations ou données qu’il contient à des fins commerciales, politiques, publicitaires ou pour toute forme de sollicitation commerciale, notamment l’envoi de courriers électroniques non sollicités."
+        },
+        {
+          "type": "subheading",
+          "text": "3. PROPRIÉTÉ INTELLECTUELLE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toutes les marques, photographies, textes, commentaires, illustrations, images animées ou non, séquences vidéo, sons, ainsi que toutes les applications informatiques susceptibles d’être utilisées pour le fonctionnement du site et, plus généralement, tous les éléments reproduits ou utilisés sur le site sont protégés par les lois en vigueur au titre de la propriété intellectuelle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ils sont la propriété pleine et entière de l’éditeur ou de ses partenaires. Toute reproduction, représentation, utilisation ou adaptation, sous quelque forme que ce soit, de tout ou partie de ces éléments, y compris les applications informatiques, sans l’accord préalable et écrit de l’éditeur, est strictement interdite. Le fait que l’éditeur n’engage pas de poursuites après avoir eu connaissance d’une utilisation non autorisée ne vaut ni acceptation de cette utilisation ni renonciation à des poursuites."
+        },
+        {
+          "type": "subheading",
+          "text": "4. GESTION DU SITE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour assurer la bonne gestion du site, l’éditeur peut à tout moment :"
+        },
+        {
+          "type": "paragraph",
+          "text": "suspendre, interrompre ou limiter l’accès à tout ou partie du site, ou réserver l’accès au site ou à certaines de ses parties à une catégorie déterminée d’internautes ;"
+        },
+        {
+          "type": "paragraph",
+          "text": "supprimer toute information susceptible de perturber le fonctionnement du site ou contrevenant aux lois et règlements ;"
+        },
+        {
+          "type": "paragraph",
+          "text": "suspendre le site afin d’effectuer des mises à jour."
+        },
+        {
+          "type": "subheading",
+          "text": "5. RESPONSABILITÉ"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’éditeur ne saurait être tenu responsable des désagréments ou dommages résultant de l’utilisation du réseau Internet, notamment en cas d’interruption de service, d’intrusion extérieure, de virus téléchargés ou de dommages causés au matériel ou aux logiciels du fait de l’utilisation de ce site."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’éditeur n’est tenu qu’à une simple obligation de moyens concernant les informations mises à la disposition des personnes accédant au site."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bien que tous les efforts aient été déployés pour assurer la fiabilité des informations contenues sur ce site, l’éditeur ne peut être tenu responsable d’éventuelles erreurs ou omissions, ni des résultats pouvant découler de l’utilisation de ces informations. En particulier, l’utilisation de liens hypertextes peut vous conduire vers d’autres sites internet sur lesquels l’éditeur n’exerce aucun contrôle."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’accès au site peut être temporairement interrompu pour des opérations de maintenance, des mises à jour ou des améliorations techniques, ou pour modifier son contenu et/ou sa présentation, sans que cette interruption ouvre droit à une quelconque compensation ou indemnité."
+        },
+        {
+          "type": "paragraph",
+          "text": "De manière générale, l’éditeur ne saurait être tenu responsable du non-respect des présentes conditions d’utilisation par les utilisateurs du site."
+        },
+        {
+          "type": "subheading",
+          "text": "6. VENTE DE BOISSONS ALCOOLISÉES"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toutes les offres présentées sur le site sont réservées aux personnes ayant atteint l’âge légal minimum pour la consommation et/ou l’achat d’alcool (le plus élevé des deux), conformément à la législation en vigueur dans leur lieu de résidence. En l’absence d’une telle législation dans votre lieu de résidence, vous devez être âgé d’au moins 21 ans pour accéder au site."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il est également rappelé que l’abus d’alcool est dangereux pour la santé et que l’alcool doit être consommé avec modération. Pour toute information adaptée à la santé de chaque internaute, Maison Eugène René lui recommande de consulter son médecin."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aucune vente ne sera effectuée entre 22 h et 8 h."
+        },
+        {
+          "type": "subheading",
+          "text": "7. LIENS HYPERTEXTES"
+        },
+        {
+          "type": "paragraph",
+          "text": "La création de tout lien hypertexte vers tout ou partie du site est strictement interdite sans l’autorisation préalable et écrite de l’éditeur."
+        },
+        {
+          "type": "paragraph",
+          "text": "En tout état de cause, tout lien devra être supprimé à la demande de l’éditeur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toute information accessible par un lien vers d’autres sites échappe au contrôle de l’éditeur, qui décline toute responsabilité quant à leur contenu."
+        },
+        {
+          "type": "subheading",
+          "text": "8. COOKIES"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’utilisateur est informé que, lors de ses visites sur le site, un cookie peut être installé automatiquement sur son navigateur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un cookie est un élément qui n’identifie pas l’utilisateur, mais qui sert à enregistrer des informations relatives à sa navigation sur le site internet. Le paramétrage de votre navigateur permet d’être informé de la présence de cookies et, le cas échéant, de les refuser selon la procédure décrite à l’adresse suivante : www.cnil.fr."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce site utilise également Google Analytics, un service d’analyse de sites internet fourni par Google Inc. (« Google »)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google Analytics utilise des cookies, fichiers texte placés sur votre ordinateur, afin d’aider le site à analyser la manière dont les utilisateurs l’utilisent. Les données générées par les cookies concernant votre utilisation du site (y compris votre adresse IP) seront transmises à Google et stockées sur des serveurs situés aux États-Unis. Google utilisera ces informations afin d’évaluer votre utilisation du site, de compiler des rapports sur l’activité du site destinés à son éditeur et de fournir d’autres services liés à l’activité du site et à l’utilisation d’Internet. Google pourra également transmettre ces données à des tiers en cas d’obligation légale ou lorsque ces tiers traitent les données pour le compte de Google, notamment l’éditeur du présent site. Google n’associera pas votre adresse IP à d’autres données détenues par Google. Vous pouvez refuser l’utilisation de cookies en sélectionnant les paramètres appropriés de votre navigateur. Toutefois, vous risquez alors de ne pas pouvoir utiliser toutes les fonctionnalités du site. En utilisant ce site internet, vous consentez expressément au traitement de vos données personnelles par Google dans les conditions et aux fins décrites ci-dessus."
+        },
+        {
+          "type": "subheading",
+          "text": "9. MODIFICATIONS DES PRÉSENTES CONDITIONS GÉNÉRALES D’UTILISATION"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’éditeur se réserve le droit de modifier à tout moment les termes, conditions et mentions des présentes conditions d’utilisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous conseillons donc vivement aux utilisateurs de les consulter de nouveau à chaque visite."
+        },
+        {
+          "type": "subheading",
+          "text": "10. DROIT APPLICABLE ET JURIDICTION COMPÉTENTE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les présentes conditions d’utilisation sont soumises au droit français. Tout litige relatif à ces conditions d’utilisation qui ne pourrait être réglé à l’amiable sera porté devant les juridictions françaises compétentes."
+        },
+        {
+          "type": "subheading",
+          "text": "NOUS CONTACTER"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour toute question concernant le fonctionnement ou l’utilisation du site, vous pouvez envoyer un message à <email>info@montecarlovermouth.com</email>."
+        }
+      ]
+    },
+
+    "terms": {
+      "title": "Conditions générales de vente",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Les présentes conditions générales de vente sont conclues entre :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maison Eugène René, société par actions simplifiée, dont le siège social est situé au 11 Avenue du 8 Septembre 1944, 21200 Beaune, France, adresse électronique du service clientèle : <email>info@montecarlovermouth.com</email>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Numéro de téléphone : +33 (0)637177357"
+        },
+        {
+          "type": "paragraph",
+          "text": "et"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les personnes souhaitant effectuer un achat sur le site internet <site>https://montecarlovermouth.com/</site>"
+        },
+        {
+          "type": "subheading",
+          "text": "Définitions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aux fins du présent contrat, les parties conviennent des définitions suivantes :"
+        },
+        {
+          "type": "paragraph",
+          "text": "« Acheteur » : désigne toute personne physique ayant atteint l’âge légal minimum pour la consommation et/ou l’achat d’alcool (l’âge le plus élevé étant retenu), conformément à la législation en vigueur dans son lieu de résidence, agissant en qualité de consommateur et ayant passé une commande de Produits par l’intermédiaire des services du Site."
+        },
+        {
+          "type": "paragraph",
+          "text": "« Vendeur » : désigne Maison Eugène René, qui propose à la vente les Produits qu’elle distribue."
+        },
+        {
+          "type": "paragraph",
+          "text": "« CGV » : désigne les présentes Conditions générales de vente."
+        },
+        {
+          "type": "paragraph",
+          "text": "« Produit » : désigne un produit proposé à la vente sous la forme d’une bouteille de vin et/ou de spiritueux. Plusieurs bouteilles de vins et/ou de spiritueux sont désignées par « les Produits »."
+        },
+        {
+          "type": "paragraph",
+          "text": "« Fiche Produit » : désigne la présentation des caractéristiques essentielles et notamment du prix d’un Produit proposé à la vente sur le Site."
+        },
+        {
+          "type": "paragraph",
+          "text": "« Site » : désigne le site internet <site>https://montecarlovermouth.com/</site>."
+        },
+        {
+          "type": "subheading",
+          "text": "1. Les Conditions générales de vente"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les présentes conditions générales de vente concernent exclusivement les Produits et services proposés à la vente en ligne par Maison Eugène René aux Acheteurs. L’accès est gratuit et ouvert à tous les internautes ayant atteint l’âge légal minimum pour la consommation et/ou l’achat d’alcool (l’âge le plus élevé étant retenu), conformément à la législation en vigueur dans leur lieu de résidence. Il vous appartient de vérifier que la législation du pays depuis lequel vous vous connectez autorise cet accès. En l’absence d’une telle législation dans votre lieu de résidence, vous devez être âgé d’au moins 21 ans pour accéder au Site. Si vous ne remplissez pas cette condition, veuillez quitter le Site immédiatement. Les CGV sont mises à la disposition des consommateurs en français et en anglais. En cas de divergence, la version française prévaut. La validation de la commande par sa confirmation implique l’acceptation par l’Acheteur des CGV en vigueur au jour de la commande."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maison Eugène René se réserve le droit de modifier les conditions générales de vente à tout moment. Les modifications prendront effet dès leur publication en ligne."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Protection des mineurs"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’abus d’alcool est dangereux pour la santé ; l’alcool doit être consommé avec modération."
+        },
+        {
+          "type": "paragraph",
+          "text": "En réglant sa commande sur le Site de Maison Eugène René, le consommateur s’engage à avoir atteint l’âge légal minimum pour la consommation et/ou l’achat d’alcool (l’âge le plus élevé étant retenu), conformément à la législation en vigueur dans son lieu de résidence. En l’absence d’une telle législation dans son lieu de résidence, il doit être âgé d’au moins 21 ans."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Boutique en ligne"
+        },
+        {
+          "type": "paragraph",
+          "text": "La boutique en ligne est accessible sur notre site internet <site>https://montecarlovermouth.com/</site>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans la boutique en ligne, chaque Produit proposé à la vente dans le catalogue de Maison Eugène René est accompagné d’un prix et d’une description détaillée. La description de chaque Produit est conforme à l’article L.111-1 du Code de la consommation. Les descriptions fournies par Maison Eugène René peuvent être modifiées à tout moment."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Prix"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le prix de vente du Produit est celui en vigueur le jour où l’Acheteur passe commande. Le prix est indiqué toutes taxes comprises, hors frais de transport. Le prix de chaque Produit figure dans le catalogue de la boutique en ligne. Les frais de livraison sont déterminés en fonction des quantités commandées et indiqués avant la validation de la commande."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maison Eugène René se réserve le droit de modifier ses prix, tout en garantissant l’application du prix fixé le jour de la commande."
+        },
+        {
+          "type": "subheading",
+          "text": "5. Commande"
+        },
+        {
+          "type": "paragraph",
+          "text": "La commande est validée lorsque l’Acheteur a accompli toutes les étapes nécessaires, à savoir :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sélectionner les articles et les ajouter au panier. Indiquer le mode de livraison souhaité et valider le panier. Se connecter ou s’inscrire afin de fournir les données nécessaires au bon traitement de la commande. Choisir le mode de paiement, confirmer la commande et effectuer le règlement. La confirmation de la commande par l’Acheteur implique l’acceptation des CGV. L’Acheteur recevra une confirmation de commande par courrier électronique."
+        },
+        {
+          "type": "paragraph",
+          "text": "Toute modification de la commande par l’Acheteur après sa confirmation doit être soumise à Maison Eugène René."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aucune vente n’aura lieu entre 22 h et 8 h."
+        },
+        {
+          "type": "subheading",
+          "text": "6. Rupture de stock"
+        },
+        {
+          "type": "paragraph",
+          "text": "En cas d’indisponibilité des Produits commandés, Maison Eugène René en informera l’Acheteur et lui proposera une solution de remplacement. L’Acheteur pourra, selon sa préférence, accepter le Produit de remplacement ou obtenir le remboursement du montant débité. Dans ce dernier cas, le contrat entre l’Acheteur et Maison Eugène René sera automatiquement résilié et les deux parties seront libérées de leurs obligations. Le compte bancaire de l’Acheteur sera crédité du montant de la commande annulée dans un délai de sept (7) jours. Toutefois, cette résolution ne concerne que la commande du ou des Produits indisponibles ; toutes les autres commandes portant sur des Produits disponibles sont maintenues."
+        },
+        {
+          "type": "subheading",
+          "text": "7. Mode de paiement"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le règlement des achats s’effectue par carte bancaire. Le prix du ou des Produits achetés est débité à l’Acheteur dès la validation et la confirmation de la commande en ligne par celui-ci."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si Maison Eugène René ne reçoit pas le paiement dans les quarante-huit heures (48 h) suivant la date de la commande, le contrat de vente est automatiquement annulé. Chacune des parties est alors libérée de ses obligations."
+        },
+        {
+          "type": "subheading",
+          "text": "8. Expédition et livraison"
+        },
+        {
+          "type": "paragraph",
+          "text": "La livraison du ou des Produits est actuellement proposée en France, à Monaco, en Espagne, en Belgique, aux Pays-Bas et au Royaume-Uni."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les frais de livraison sont à la charge de l’Acheteur, au tarif en vigueur à la date de la commande."
+        },
+        {
+          "type": "paragraph",
+          "text": "En cas d’absence au lieu de livraison, des frais de transport supplémentaires pourront être facturés à l’Acheteur. Le délai de livraison est de 10 jours ouvrables à compter du lendemain du traitement de la commande validée et payée. Lors de la livraison, l’Acheteur doit vérifier l’état de l’emballage et le contenu du ou des colis. En cas de dommage ou de non-conformité, l’Acheteur doit formuler des réserves détaillées sur le bon de livraison, en précisant les anomalies constatées, et en informer rapidement Maison Eugène René. Si une casse est constatée, l’Acheteur doit refuser le colis endommagé, l’indiquer sur le bon de livraison et en informer immédiatement Maison Eugène René par courrier électronique ou par téléphone (voir les coordonnées du Vendeur au début du présent document). Lorsque l’Acheteur signe le bon de livraison sans réserve, le ou les colis sont réputés livrés en bon état et conformément à la commande."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Produits sont livrés à l’adresse de livraison indiquée par l’Acheteur lors de la commande."
+        },
+        {
+          "type": "paragraph",
+          "text": "En cas d’adresse de livraison incomplète ou incorrecte entraînant le retour du ou des Produits commandés par le transporteur, l’intégralité des frais supplémentaires occasionnés par cet oubli ou cette erreur sera à la charge de l’Acheteur. La réexpédition de la commande ne sera effectuée qu’après paiement des frais de réexpédition par l’Acheteur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Produits sont livrés conformément aux conditions de livraison du transporteur. Maison Eugène René ne saurait être tenue responsable d’un incident survenu pendant le transport. Toutefois, Maison Eugène René veillera à ce que l’Acheteur soit remboursé, directement ou par l’intermédiaire du transporteur."
+        },
+        {
+          "type": "subheading",
+          "text": "9. Droit de rétractation"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’Acheteur dispose d’un délai de quatorze (14) jours francs à compter de la date de livraison de la commande pour notifier son intention d’exercer son droit de rétractation et retourner l’article livré en vue d’un échange ou d’un remboursement, selon son choix. Les frais de retour sont à la charge de l’Acheteur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour des raisons d’hygiène et de protection de la santé, l’Acheteur ne pourra pas exercer son droit de rétractation une fois le Produit livré descellé."
+        },
+        {
+          "type": "paragraph",
+          "text": "La notification de l’intention de se rétracter peut être effectuée au moyen du formulaire ci-dessous, adressé au service clientèle par courrier électronique ou par téléphone."
+        },
+        {
+          "type": "paragraph",
+          "text": "À l’attention de Maison Eugène René SAS"
+        },
+        {
+          "type": "paragraph",
+          "text": "11 Avenue du 8 Septembre 1944, 21200 Beaune, France"
+        },
+        {
+          "type": "paragraph",
+          "text": "E-mail : <email>info@montecarlovermouth.com</email>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Téléphone : +33 (0)637177357"
+        },
+        {
+          "type": "paragraph",
+          "text": "Je/Nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/la prestation de services (*) ci-dessous :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Commandé le (*)/reçu le (*) :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Numéro de commande :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nom du ou des consommateurs :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Adresse du ou des consommateurs :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Signature du ou des consommateurs (uniquement en cas de notification du présent formulaire sur papier) :"
+        },
+        {
+          "type": "paragraph",
+          "text": "Date :"
+        },
+        {
+          "type": "paragraph",
+          "text": "(*) Rayez la mention inutile."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maison Eugène René s’engage à rembourser l’Acheteur dans un délai maximal de quatorze (14) jours francs suivant la notification de rétractation, à condition que les Produits soient retournés intacts. Les frais de retour du Produit restent à la charge de l’Acheteur."
+        },
+        {
+          "type": "subheading",
+          "text": "10. Garanties"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Produits fournis par le Vendeur bénéficient de plein droit et sans paiement supplémentaire, indépendamment du droit de rétractation, conformément aux dispositions légales :"
+        },
+        {
+          "type": "paragraph",
+          "text": "- de la garantie légale de conformité, pour les emballages des Produits qui s’avèrent défectueux, détériorés, endommagés ou qui ne correspondent pas à la commande ;"
+        },
+        {
+          "type": "paragraph",
+          "text": "- de la garantie légale contre les vices cachés résultant d’un défaut de matière, de conception ou de fabrication, affectant les Produits livrés et les rendant impropres à leur utilisation. Cette garantie ne couvre pas la détérioration du Produit due au transport ou à des conditions de stockage inadaptées (température, humidité, exposition à la lumière). En outre, aucun retour ne sera accepté pour des motifs subjectifs de non-conformité (par exemple, sans que cette liste soit limitative, le goût). Pour faire valoir ses droits, l’Acheteur doit informer le Vendeur par écrit de la non-conformité des Produits dans un délai maximal de quatorze (14) jours à compter de leur livraison, ou de la découverte de vices cachés dans un délai maximal de quatorze (14) jours à compter de leur découverte."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le Vendeur remboursera ou remplacera les Produits sous garantie jugés non conformes ou défectueux. Dans ce cas, l’article 6 des CGV s’appliquera en cas de rupture de stock."
+        },
+        {
+          "type": "paragraph",
+          "text": "Au-delà de ce délai, le Vendeur ne peut garantir les Produits, car aucun contrôle ne peut être effectué sur la qualité du lieu de stockage (élément essentiel à la conservation du Produit), sauf si l’Acheteur est en mesure de prouver que la détérioration du Produit est antérieure à la vente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le remboursement des Produits jugés non conformes ou défectueux sera effectué dans les meilleurs délais et au plus tard dans les quinze (15) jours suivant la constatation de la non-conformité ou du vice caché par le Vendeur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le remboursement sera effectué soit par crédit sur le compte bancaire de l’Acheteur, soit par l’envoi d’un chèque."
+        },
+        {
+          "type": "paragraph",
+          "text": "La responsabilité du Vendeur ne saurait être engagée dans les cas suivants :"
+        },
+        {
+          "type": "paragraph",
+          "text": "- non-respect de la législation du pays dans lequel les Produits sont livrés, dont la vérification incombe à l’Acheteur ;"
+        },
+        {
+          "type": "paragraph",
+          "text": "- en cas de mauvaise utilisation, d’utilisation professionnelle, de négligence ou de défaut d’entretien de la part de l’Acheteur, ainsi qu’en cas d’usure normale du Produit, d’accident ou de force majeure."
+        },
+        {
+          "type": "paragraph",
+          "text": "En tout état de cause, la garantie du Vendeur est limitée au remplacement ou au remboursement des Produits non conformes ou défectueux, ce que le client accepte expressément."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le Vendeur décline toute responsabilité en cas de dysfonctionnements, de défaillances techniques ou de problèmes d’accès au site internet, quelle qu’en soit la raison, la durée ou la fréquence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les visuels présentés sur le Site ne sont pas contractuels."
+        },
+        {
+          "type": "subheading",
+          "text": "11. Médiation de la consommation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conformément à l’article L.612-1 du Code de la consommation français, tout consommateur a le droit de recourir gratuitement à un médiateur de la consommation afin de rechercher une résolution amiable de son litige avec un professionnel. Il est précisé que la médiation n’est pas obligatoire, mais simplement proposée comme moyen de règlement des différends sans recours aux tribunaux."
+        },
+        {
+          "type": "subheading",
+          "text": "12. Nullité d’une clause"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toute clause des CGV déclarée nulle en application d’une loi, d’un règlement ou d’une décision définitive d’une juridiction compétente sera réputée sans effet, sans que cette nullité n’affecte les autres dispositions ni la validité des CGV. Dans la mesure du possible, si une clause, une sous-clause ou une partie de celle-ci peut être séparée du reste afin de rendre valable la partie restante, la clause devra être interprétée en ce sens. À défaut, l’Acheteur accepte que la clause concernée soit rectifiée et interprétée de manière à respecter son intention initiale, conformément à la loi."
+        },
+        {
+          "type": "subheading",
+          "text": "13. Règlement des litiges"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les présentes conditions générales de vente sont régies par le droit français."
+        },
+        {
+          "type": "paragraph",
+          "text": "En cas de réclamation, nous vous invitons à nous contacter par courrier électronique à l’adresse <email>info@montecarlovermouth.com</email> afin de rechercher une solution amiable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tout litige relatif aux CGV qui ne pourrait être résolu à l’amiable sera porté devant les tribunaux français compétents."
+        }
+      ]
+    },
+
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dernière mise à jour : 15 décembre 2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "La présente Politique de confidentialité décrit nos politiques et procédures concernant la collecte, l’utilisation et la divulgation de vos informations lorsque vous utilisez le Service. Elle vous informe également de vos droits en matière de confidentialité et de la manière dont la loi vous protège."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous utilisons vos Données personnelles pour fournir et améliorer le Service. En utilisant le Service, vous acceptez la collecte et l’utilisation d’informations conformément à la présente Politique de confidentialité. Cette Politique de confidentialité a été élaborée à l’aide du <generator>Générateur gratuit de politique de confidentialité</generator>."
+        },
+        {
+          "type": "heading",
+          "text": "Interprétation et définitions"
+        },
+        {
+          "type": "subheading",
+          "text": "Interprétation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les mots dont la première lettre est une majuscule ont la signification définie dans les conditions suivantes. Ces définitions ont la même signification, qu’elles soient employées au singulier ou au pluriel."
+        },
+        {
+          "type": "subheading",
+          "text": "Définitions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aux fins de la présente Politique de confidentialité :"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Compte</strong> désigne un compte unique créé pour vous permettre d’accéder à notre Service ou à certaines de ses fonctionnalités."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Société affiliée</strong> désigne une entité qui contrôle une partie, est contrôlée par elle ou se trouve sous un contrôle commun avec elle, le terme « contrôle » signifiant la détention de 50 % ou plus des actions, participations ou autres titres donnant le droit de voter pour l’élection des administrateurs ou autres organes de direction."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Société</strong> (désignée par « la Société », « nous », « notre » ou « nos » dans le présent document) désigne Monte Carlo Vermouth, 31 Av. Princesse Grace, Monte Carlo."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies</strong> désigne les petits fichiers placés sur votre ordinateur, appareil mobile ou tout autre appareil par un site Internet et contenant, entre autres, des informations relatives à votre historique de navigation sur ce site."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Pays</strong> désigne : Monaco."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Appareil</strong> désigne tout dispositif permettant d’accéder au Service, tel qu’un ordinateur, un téléphone portable ou une tablette numérique."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Données personnelles</strong> désigne toute information se rapportant à une personne physique identifiée ou identifiable."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Service</strong> désigne le Site Internet."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Prestataire de services</strong> désigne toute personne physique ou morale qui traite des données pour le compte de la Société. Il peut s’agir d’entreprises ou de personnes tierces employées par la Société pour faciliter le Service, le fournir en son nom, réaliser des prestations liées à celui-ci ou aider la Société à analyser son utilisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Données d’utilisation</strong> désigne les données collectées automatiquement, générées soit par l’utilisation du Service, soit par son infrastructure (par exemple, la durée de consultation d’une page)."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Site Internet</strong> désigne Monte Carlo Vermouth, accessible à l’adresse <site>https://montecarlovermouth.com/</site>."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Vous</strong> désigne la personne physique qui accède au Service ou l’utilise, ou l’entreprise ou autre personne morale au nom de laquelle cette personne accède au Service ou l’utilise, selon le cas."
+        },
+        {
+          "type": "heading",
+          "text": "Collecte et utilisation de vos données personnelles"
+        },
+        {
+          "type": "subheading",
+          "text": "Types de données collectées"
+        },
+        {
+          "type": "subheading",
+          "text": "Données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsque vous utilisez notre Service, nous pouvons vous demander de fournir certaines informations permettant de vous contacter ou de vous identifier. Ces informations peuvent notamment inclure :"
+        },
+        {
+          "type": "list",
+          "items": ["Adresse e-mail", "Données d’utilisation"]
+        },
+        {
+          "type": "subheading",
+          "text": "Données d’utilisation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Données d’utilisation sont collectées automatiquement lors de l’utilisation du Service."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Données d’utilisation peuvent notamment comprendre l’adresse de protocole Internet de votre Appareil (par exemple, l’adresse IP), le type et la version du navigateur, les pages de notre Service que vous consultez, la date et l’heure de votre visite, le temps passé sur ces pages, des identifiants uniques de l’appareil et d’autres données de diagnostic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsque vous accédez au Service depuis ou au moyen d’un appareil mobile, nous pouvons collecter automatiquement certaines informations, notamment le type d’appareil mobile utilisé, son identifiant unique, son adresse IP, son système d’exploitation, le type de navigateur Internet mobile, des identifiants uniques de l’appareil et d’autres données de diagnostic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous pouvons également collecter les informations envoyées par votre navigateur chaque fois que vous consultez notre Service ou que vous y accédez depuis un appareil mobile."
+        },
+        {
+          "type": "subheading",
+          "text": "Technologies de suivi et cookies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous utilisons des Cookies et des technologies de suivi similaires pour suivre l’activité sur notre Service et conserver certaines informations. Ces technologies comprennent notamment les balises, les marqueurs et les scripts, qui permettent de collecter et suivre des informations ainsi que d’améliorer et d’analyser notre Service. Les technologies utilisées peuvent inclure :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Cookies ou cookies de navigateur.</strong> Un cookie est un petit fichier placé sur votre Appareil. Vous pouvez configurer votre navigateur pour refuser tous les Cookies ou pour signaler l’envoi d’un Cookie. Toutefois, si vous n’acceptez pas les Cookies, certaines parties de notre Service pourraient ne pas être accessibles. Sauf si vous avez configuré votre navigateur pour les refuser, notre Service peut utiliser des Cookies.",
+            "<strong>Balises web.</strong> Certaines sections de notre Service et de nos e-mails peuvent contenir de petits fichiers électroniques appelés balises web (également connus sous le nom de GIF transparents, pixels espions ou GIF à pixel unique), qui permettent notamment à la Société de compter les utilisateurs ayant consulté ces pages ou ouvert un e-mail et de produire d’autres statistiques (par exemple, mesurer la popularité d’une section et vérifier l’intégrité du système et du serveur)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Les Cookies peuvent être « persistants » ou « de session ». Les Cookies persistants restent sur votre ordinateur ou appareil mobile lorsque vous vous déconnectez, tandis que les Cookies de session sont supprimés dès que vous fermez votre navigateur. Pour en savoir plus, consultez l’article du <privacyGuide>site Free Privacy Policy</privacyGuide>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous utilisons des Cookies de session et persistants aux fins suivantes :"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies nécessaires / essentiels</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Type : Cookies de session"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gérés par : nous"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalité : Ces Cookies sont indispensables pour vous fournir les services disponibles sur le Site Internet et vous permettre d’utiliser certaines de ses fonctionnalités. Ils contribuent à authentifier les utilisateurs et à prévenir l’utilisation frauduleuse des comptes. Sans ces Cookies, les services que vous demandez ne peuvent pas être fournis, et nous les utilisons uniquement pour assurer ces services."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies d’acceptation de la Politique de cookies / de l’avis</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Type : Cookies persistants"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gérés par : nous"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalité : Ces Cookies permettent de déterminer si les utilisateurs ont accepté l’utilisation de cookies sur le Site Internet."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies de fonctionnalité</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Type : Cookies persistants"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gérés par : nous"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalité : Ces Cookies nous permettent de mémoriser les choix que vous effectuez sur le Site Internet, notamment vos identifiants de connexion ou vos préférences linguistiques. Ils visent à personnaliser votre expérience et à vous éviter de saisir à nouveau vos préférences chaque fois que vous utilisez le Site Internet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour plus d’informations sur les cookies que nous utilisons et sur vos choix à leur sujet, veuillez consulter notre Politique de cookies ou la section relative aux cookies de la présente Politique de confidentialité."
+        },
+        {
+          "type": "subheading",
+          "text": "Utilisation de vos données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Société peut utiliser les Données personnelles aux fins suivantes :"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Fournir et maintenir notre Service</strong>, notamment en surveillant son utilisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Gérer votre Compte :</strong> assurer votre inscription en tant qu’utilisateur du Service. Les Données personnelles que vous fournissez peuvent vous donner accès à différentes fonctionnalités réservées aux utilisateurs inscrits."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Exécuter un contrat :</strong> établir, respecter et exécuter le contrat d’achat des produits, articles ou services que vous avez achetés, ou tout autre contrat conclu avec nous par l’intermédiaire du Service."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Vous contacter :</strong> par e-mail, téléphone, SMS ou tout autre moyen de communication électronique équivalent, comme les notifications push d’une application mobile, concernant les mises à jour ou les communications relatives aux fonctionnalités, produits ou services contractuels, y compris les mises à jour de sécurité, lorsque cela est nécessaire ou raisonnable pour leur mise en œuvre."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Vous communiquer</strong> des actualités, offres spéciales et informations générales sur d’autres biens, services et événements que nous proposons et qui sont similaires à ceux que vous avez déjà achetés ou au sujet desquels vous vous êtes renseigné, sauf si vous avez choisi de ne pas recevoir ces informations."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Gérer vos demandes :</strong> prendre en charge et traiter les demandes que vous nous adressez."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Dans le cadre d’opérations commerciales :</strong> nous pouvons utiliser vos informations pour évaluer ou réaliser une fusion, scission, restructuration, réorganisation, dissolution ou autre vente ou transfert de tout ou partie de nos actifs, que ce soit dans le cadre de la poursuite de l’activité ou d’une procédure de faillite, liquidation ou procédure similaire, au cours de laquelle les Données personnelles de nos utilisateurs figureraient parmi les actifs transférés."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>À d’autres fins :</strong> nous pouvons utiliser vos informations, notamment pour l’analyse de données, l’identification des tendances d’utilisation, l’évaluation de l’efficacité de nos campagnes promotionnelles et l’amélioration de notre Service, de nos produits, de nos services, de notre marketing et de votre expérience."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous pouvons partager vos informations personnelles dans les situations suivantes :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Avec des Prestataires de services :</strong> nous pouvons partager vos informations personnelles avec eux pour surveiller et analyser l’utilisation de notre Service ou pour vous contacter.",
+            "<strong>Dans le cadre d’opérations commerciales :</strong> nous pouvons partager ou transférer vos informations personnelles à l’occasion de, ou pendant les négociations relatives à, une fusion, une vente des actifs de la Société, un financement ou l’acquisition de tout ou partie de notre activité par une autre entreprise.",
+            "<strong>Avec des Sociétés affiliées :</strong> nous pouvons partager vos informations avec nos sociétés affiliées, auxquelles nous demanderons de respecter la présente Politique de confidentialité. Elles comprennent notre société mère, nos filiales, nos partenaires de coentreprise et toute autre société que nous contrôlons ou qui est sous contrôle commun avec nous.",
+            "<strong>Avec des partenaires commerciaux :</strong> nous pouvons partager vos informations avec nos partenaires commerciaux pour vous proposer certains produits, services ou promotions.",
+            "<strong>Avec d’autres utilisateurs :</strong> lorsque vous partagez des informations personnelles ou interagissez avec d’autres utilisateurs dans des espaces publics, ces informations peuvent être consultées par tous et diffusées publiquement en dehors du Service.",
+            "<strong>Avec votre consentement :</strong> nous pouvons divulguer vos informations personnelles à toute autre fin avec votre consentement."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Conservation de vos données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Société conservera vos Données personnelles uniquement pendant la durée nécessaire aux finalités énoncées dans la présente Politique de confidentialité. Nous les conserverons et les utiliserons dans la mesure nécessaire pour respecter nos obligations légales (par exemple, lorsque la loi nous impose leur conservation), résoudre les litiges et faire appliquer nos accords et politiques juridiques."
+        },
+        {
+          "type": "paragraph",
+          "text": "La Société conservera également les Données d’utilisation à des fins d’analyse interne. En règle générale, elles sont conservées moins longtemps, sauf si elles servent à renforcer la sécurité ou à améliorer les fonctionnalités de notre Service, ou si la loi nous impose de les conserver plus longtemps."
+        },
+        {
+          "type": "subheading",
+          "text": "Transfert de vos données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vos informations, y compris vos Données personnelles, sont traitées dans les bureaux de la Société et dans les autres lieux où se trouvent les parties participant au traitement. Elles peuvent donc être transférées vers, et conservées sur, des ordinateurs situés en dehors de votre État, province, pays ou autre juridiction, dont les lois de protection des données peuvent différer de celles de votre juridiction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Votre consentement à la présente Politique de confidentialité, suivi de la transmission de ces informations, constitue votre accord à ce transfert."
+        },
+        {
+          "type": "paragraph",
+          "text": "La Société prendra toutes les mesures raisonnablement nécessaires pour garantir que vos données sont traitées en toute sécurité et conformément à la présente Politique de confidentialité. Aucun transfert de vos Données personnelles vers une organisation ou un pays n’aura lieu sans garanties adéquates, notamment en matière de sécurité de vos données et autres informations personnelles."
+        },
+        {
+          "type": "subheading",
+          "text": "Suppression de vos données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vous avez le droit de supprimer les Données personnelles que nous avons collectées à votre sujet ou de nous demander de vous aider à les supprimer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notre Service peut vous permettre de supprimer directement certaines informations vous concernant."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vous pouvez mettre à jour, modifier ou supprimer vos informations à tout moment en vous connectant à votre Compte, si vous en possédez un, puis en accédant aux paramètres de gestion de vos informations personnelles. Vous pouvez également nous contacter pour demander l’accès à vos informations personnelles, leur rectification ou leur suppression."
+        },
+        {
+          "type": "paragraph",
+          "text": "Veuillez toutefois noter que nous pouvons être tenus de conserver certaines informations lorsque nous avons une obligation légale ou une base juridique pour le faire."
+        },
+        {
+          "type": "subheading",
+          "text": "Divulgation de vos données personnelles"
+        },
+        {
+          "type": "subheading",
+          "text": "Opérations commerciales"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si la Société participe à une fusion, une acquisition ou une vente d’actifs, vos Données personnelles peuvent être transférées. Nous vous en informerons avant le transfert et avant qu’elles ne soient soumises à une Politique de confidentialité différente."
+        },
+        {
+          "type": "subheading",
+          "text": "Application de la loi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans certaines circonstances, la Société peut être tenue de divulguer vos Données personnelles si la loi l’exige ou en réponse à des demandes valides d’autorités publiques (par exemple, un tribunal ou une administration)."
+        },
+        {
+          "type": "subheading",
+          "text": "Autres obligations légales"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Société peut divulguer vos Données personnelles si elle estime de bonne foi que cette mesure est nécessaire pour :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Respecter une obligation légale",
+            "Protéger et défendre les droits ou les biens de la Société",
+            "Prévenir ou enquêter sur d’éventuels actes répréhensibles liés au Service",
+            "Protéger la sécurité personnelle des utilisateurs du Service ou du public",
+            "Se prémunir contre toute responsabilité juridique"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sécurité de vos données personnelles"
+        },
+        {
+          "type": "paragraph",
+          "text": "La sécurité de vos Données personnelles est importante pour nous, mais aucune méthode de transmission sur Internet ni de stockage électronique n’est sûre à 100 %. Bien que nous mettions en œuvre des moyens commercialement raisonnables pour protéger vos Données personnelles, nous ne pouvons pas garantir leur sécurité absolue."
+        },
+        {
+          "type": "heading",
+          "text": "Confidentialité des enfants"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notre Service ne s’adresse pas aux personnes de moins de 13 ans. Nous ne recueillons pas sciemment d’informations permettant d’identifier personnellement des enfants de moins de 13 ans. Si vous êtes parent ou tuteur et savez que votre enfant nous a fourni des Données personnelles, veuillez nous contacter. Si nous découvrons que nous avons recueilli des Données personnelles d’un enfant de moins de 13 ans sans avoir vérifié le consentement parental, nous prendrons des mesures pour supprimer ces informations de nos serveurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si nous devons nous fonder sur le consentement comme base juridique pour traiter vos informations et que votre pays exige le consentement d’un parent ou tuteur, nous pouvons demander ce consentement avant de collecter et d’utiliser les informations."
+        },
+        {
+          "type": "heading",
+          "text": "Liens vers d’autres sites Internet"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notre Service peut contenir des liens vers des sites Internet qui ne sont pas exploités par nous. Si vous cliquez sur un lien tiers, vous serez redirigé vers le site concerné. Nous vous recommandons vivement de consulter la Politique de confidentialité de chaque site que vous visitez."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous n’avons aucun contrôle sur le contenu, les politiques de confidentialité ou les pratiques des sites ou services tiers et déclinons toute responsabilité à cet égard."
+        },
+        {
+          "type": "heading",
+          "text": "Modifications de la présente Politique de confidentialité"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous pouvons mettre à jour notre Politique de confidentialité de temps à autre. Nous vous informerons de toute modification en publiant la nouvelle Politique de confidentialité sur cette page."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous vous informerons par e-mail et/ou au moyen d’un avis bien visible sur notre Service avant l’entrée en vigueur des modifications et mettrons à jour la date de « Dernière mise à jour » figurant en haut de la présente Politique de confidentialité."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous vous conseillons de consulter régulièrement cette Politique de confidentialité pour prendre connaissance des éventuelles modifications. Celles-ci prennent effet dès leur publication sur cette page."
+        },
+        {
+          "type": "heading",
+          "text": "Nous contacter"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si vous avez des questions concernant la présente Politique de confidentialité, vous pouvez nous contacter :"
+        },
+        {
+          "type": "list",
+          "items": ["Par e-mail : <email>info@montecarlovermouth.com</email>"]
+        }
+      ]
+    },
+
+    "cookies": {
+      "title": "Politique des cookies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dernière mise à jour : 15 décembre 2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "La présente Politique relative aux cookies explique ce que sont les cookies et comment nous les utilisons. Nous vous invitons à lire cette politique afin de comprendre les types de cookies que nous utilisons, les informations que nous recueillons au moyen de ces cookies et la manière dont ces informations sont utilisées. Cette Politique relative aux cookies a été créée à l’aide du <generator>Générateur gratuit de politique relative aux cookies</generator>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les cookies ne contiennent généralement aucune information permettant d’identifier personnellement un utilisateur, mais les informations personnelles que nous conservons à votre sujet peuvent être associées aux informations stockées dans les cookies et obtenues grâce à ceux-ci. Pour en savoir plus sur la manière dont nous utilisons, stockons et protégeons vos données personnelles, veuillez consulter notre <privacyPolicy>Politique de confidentialité</privacyPolicy>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous ne stockons pas d’informations personnelles sensibles, telles que les adresses postales, les mots de passe des comptes, etc., dans les cookies que nous utilisons."
+        },
+        {
+          "type": "heading",
+          "text": "Interprétation et définitions"
+        },
+        {
+          "type": "subheading",
+          "text": "Interprétation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les termes dont la première lettre est une majuscule ont la signification définie dans les conditions suivantes. Ces définitions ont la même signification, qu’ils soient employés au singulier ou au pluriel."
+        },
+        {
+          "type": "subheading",
+          "text": "Définitions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aux fins de la présente Politique relative aux cookies :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Société</strong> (désignée par « la Société », « Nous », « Notre » ou « Nos » dans la présente Politique relative aux cookies) désigne Monte Carlo Vermouth, 31 Av. Princesse Grace, Monte Carlo.",
+            "<strong>Cookies</strong> désigne de petits fichiers placés sur votre ordinateur, votre appareil mobile ou tout autre appareil par un site web et contenant notamment des informations relatives à votre historique de navigation sur ce site.",
+            "<strong>Site web</strong> désigne Monte Carlo Vermouth, accessible à l’adresse <site>https://montecarlovermouth.com/</site>.",
+            "<strong>Vous</strong> désigne la personne physique qui accède au Site web ou l’utilise, ou l’entreprise ou toute autre personne morale au nom de laquelle cette personne accède au Site web ou l’utilise, selon le cas."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Utilisation des cookies"
+        },
+        {
+          "type": "subheading",
+          "text": "Types de cookies que nous utilisons"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les cookies peuvent être « persistants » ou « de session ». Les cookies persistants restent sur votre ordinateur personnel ou votre appareil mobile lorsque vous vous déconnectez, tandis que les cookies de session sont supprimés dès que vous fermez votre navigateur web."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nous utilisons à la fois des cookies de session et des cookies persistants aux fins décrites ci-dessous :"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies nécessaires / essentiels</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Type : cookies de session"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gérés par : nous"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalité : ces cookies sont indispensables pour vous fournir les services disponibles sur le Site web et vous permettre d’utiliser certaines de ses fonctionnalités. Ils contribuent à authentifier les utilisateurs et à prévenir l’utilisation frauduleuse des comptes utilisateurs. Sans ces cookies, les services que vous avez demandés ne peuvent pas être fournis, et nous les utilisons uniquement pour vous fournir ces services."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Cookies de fonctionnalité</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Type : cookies persistants"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gérés par : nous"
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalité : ces cookies nous permettent de mémoriser les choix que vous effectuez lorsque vous utilisez le Site web, tels que vos identifiants de connexion ou vos préférences linguistiques. Ils ont pour but de vous offrir une expérience plus personnalisée et de vous éviter de devoir saisir à nouveau vos préférences à chaque visite sur le Site web."
+        },
+        {
+          "type": "subheading",
+          "text": "Vos choix concernant les cookies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si vous préférez éviter l’utilisation de cookies sur le Site web, vous devez d’abord désactiver les cookies dans votre navigateur, puis supprimer les cookies enregistrés dans celui-ci et associés à ce site. Vous pouvez utiliser cette option à tout moment pour empêcher l’utilisation des cookies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si vous n’acceptez pas nos cookies, vous pourriez rencontrer certains désagréments lors de l’utilisation du Site web et certaines fonctionnalités pourraient ne pas fonctionner correctement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si vous souhaitez supprimer les cookies ou demander à votre navigateur web de les supprimer ou de les refuser, veuillez consulter les pages d’aide de votre navigateur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le navigateur Chrome, veuillez consulter cette page de Google : <chrome>https://support.google.com/accounts/answer/32050</chrome>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le navigateur Internet Explorer, veuillez consulter cette page de Microsoft : <microsoft>http://support.microsoft.com/kb/278835</microsoft>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le navigateur Firefox, veuillez consulter cette page de Mozilla : <firefox>https://support.mozilla.org/en-US/kb/delete-cookies-remove-info-websites-stored</firefox>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le navigateur Safari, veuillez consulter cette page d’Apple : <safari>https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac</safari>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour tout autre navigateur web, veuillez consulter les pages officielles de celui-ci."
+        },
+        {
+          "type": "subheading",
+          "text": "Informations complémentaires sur les cookies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vous pouvez en savoir plus sur les cookies : <cookiesGuide>Cookies : à quoi servent-ils ?</cookiesGuide>."
+        },
+        {
+          "type": "subheading",
+          "text": "Nous contacter"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si vous avez des questions concernant la présente Politique relative aux cookies, vous pouvez nous contacter :"
+        },
+        {
+          "type": "list",
+          "items": ["Par e-mail : <email>info@montecarlovermouth.com</email>"]
+        }
+      ]
+    }
+  },
+
+  "seo": {
+    "home": {
+      "title": "Monte Carlo Vermouth | Vermouth Premium Inspiré de Monaco",
+      "description": "Découvrez Monte Carlo Vermouth, une expression raffinée de l'élégance monégasque, alliant vins italiens, plantes aromatiques françaises et caractère méditerranéen."
+    },
+    "story": {
+      "title": "Notre Histoire | L'Héritage de Monte Carlo Vermouth",
+      "description": "Explorez l'histoire de Monte Carlo Vermouth, où les traditions viticoles italiennes, les plantes aromatiques françaises et l'élégance de Monaco se rencontrent."
+    },
+    "vermouth": {
+      "title": "Le Vermouth | Monte Carlo Vermouth",
+      "description": "Découvrez le savoir-faire de Monte Carlo Vermouth, élaboré à partir de vins italiens sélectionnés, de plantes aromatiques françaises et de roses inspirées de Monaco."
+    },
+    "mixology": {
+      "title": "Cocktails & Mixologie | Monte Carlo Vermouth",
+      "description": "Explorez des recettes de cocktails signature à base de Monte Carlo Vermouth. Découvrez des associations créatives, des ingrédients raffinés et l'art de déguster le vermouth."
+    },
+    "products": {
+      "title": "Nos Produits | Monte Carlo Vermouth",
+      "description": "Découvrez Monte Carlo Vermouth Bianco et Rosso, deux expressions de vermouth premium élaborées à partir de vins italiens et de plantes aromatiques."
+    },
+    "news": {
+      "title": "Actualités & Histoires | Monte Carlo Vermouth",
+      "description": "Retrouvez les actualités, événements et histoires de Monte Carlo Vermouth. Découvrez notre marque, la culture du vermouth, notre savoir-faire et nos événements."
+    },
+    "product": {
+      "bianco": {
+        "title": "Vermouth Blanc Bianco | Monte Carlo Vermouth",
+        "description": "Découvrez Monte Carlo Vermouth Bianco, un vermouth blanc premium inspiré de Monaco, associant des vins italiens sélectionnés à des plantes aromatiques."
+      },
+      "rosso": {
+        "title": "Vermouth Rouge Rosso | Monte Carlo Vermouth",
+        "description": "Découvrez Monte Carlo Vermouth Rosso, un vermouth rouge premium au caractère aromatique riche, élaboré à partir de vins italiens sélectionnés et de plantes aromatiques."
+      }
+    },
+    "article": {
+      "wineParis2026": {
+        "title": "Monte Carlo Vermouth à Wine Paris 2026 | Actualités",
+        "description": "Découvrez Monte Carlo Vermouth à Wine Paris 2026, un salon international des vins et spiritueux réunissant producteurs, professionnels et marques premium."
+      },
+      "merryChristmas": {
+        "title": "Joyeux Noël de Monte Carlo Vermouth | Actualités",
+        "description": "Célébrez les fêtes avec Monte Carlo Vermouth. Découvrez nos vœux de Noël et l'élégance de Bianco et Rosso comme idées de cadeaux pour les fêtes."
+      },
+      "bitterTincture": {
+        "title": "L'Histoire et l'Évolution du Vermouth | Actualités",
+        "description": "Explorez l'histoire fascinante du vermouth, de ses origines amères traditionnelles à sa renaissance moderne comme apéritif raffiné et ingrédient de cocktails."
+      },
+      "availableOnline": {
+        "title": "Monte Carlo Vermouth Disponible en Ligne | Actualités",
+        "description": "Découvrez l'annonce de la disponibilité en ligne de Monte Carlo Vermouth et apprenez-en plus sur nos vermouths premium Bianco et Rosso."
+      },
+      "chalet": {
+        "title": "Le Chalet Monte Carlo Vermouth à Monaco | Actualités",
+        "description": "Découvrez le Chalet Monte Carlo Vermouth à Monaco, un lieu festif célébrant le vermouth premium, les dégustations raffinées et l'élégance méditerranéenne."
+      },
+      "livingWall": {
+        "title": "Le Mur Végétal Monte Carlo Vermouth | Actualités",
+        "description": "Explorez l'expérience du mur végétal Monte Carlo Vermouth au Club La Vigie, à Monaco, avec des cocktails uniques et une célébration mémorable."
+      }
+    },
+    "notFound": {
+      "title": "404 - Page Introuvable | Monte Carlo Vermouth",
+      "description": "La page que vous recherchez est introuvable. Explorez Monte Carlo Vermouth et découvrez nos produits, cocktails, histoires et dernières actualités."
+    },
+    "legal": {
+      "legalNotice": {
+        "title": "Mentions légales | Monte Carlo Vermouth",
+        "description": "Consultez les mentions légales de Monte Carlo Vermouth : informations sur la société, propriété du site, propriété intellectuelle et conditions d'utilisation."
+      },
+      "terms": {
+        "title": "Conditions générales de vente | Monte Carlo Vermouth",
+        "description": "Consultez les conditions générales de vente de Monte Carlo Vermouth : commandes, paiements, livraison, rétractation et garanties."
+      },
+      "privacy": {
+        "title": "Politique de confidentialité | Monte Carlo Vermouth",
+        "description": "Découvrez comment Monte Carlo Vermouth collecte, utilise, conserve et protège vos données personnelles, ainsi que vos droits."
+      },
+      "cookies": {
+        "title": "Politique des cookies | Monte Carlo Vermouth",
+        "description": "Découvrez comment Monte Carlo Vermouth utilise les cookies, les différents types de cookies employés et comment gérer vos préférences."
+      }
+    }
   }
 }

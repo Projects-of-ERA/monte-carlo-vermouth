@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAgeVerification } from '../../context/AgeVerificationContext';
 
 import './AgeVerification.css';
@@ -46,6 +46,8 @@ const AgeVerification = () => {
   const pathLanguage = pathname.split('/')[1];
   const currentLanguage: Language =
     pathLanguage === 'fr' || pathLanguage === 'es' ? pathLanguage : 'en';
+
+  const langPrefix = currentLanguage === 'en' ? '' : `/${currentLanguage}`;
 
   useEffect(() => {
     // if (isVerified) return;
@@ -185,10 +187,10 @@ const AgeVerification = () => {
               <Trans
                 i18nKey="ageVerification.description"
                 components={{
-                  legal: <a href="#" onClick={(e) => e.preventDefault()} />,
-                  conditions: <a href="#" onClick={(e) => e.preventDefault()} />,
-                  privacy: <a href="#" onClick={(e) => e.preventDefault()} />,
-                  cookies: <a href="#" onClick={(e) => e.preventDefault()} />,
+                  legal: <Link to={`${langPrefix}/legal-notice`} />,
+                  conditions: <Link to={`${langPrefix}/terms-and-conditions`} />,
+                  privacy: <Link to={`${langPrefix}/privacy-policy`} />,
+                  cookies: <Link to={`${langPrefix}/cookies-policy`} />,
                 }}
               />
             </p>

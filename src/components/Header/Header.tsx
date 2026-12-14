@@ -21,6 +21,19 @@ const Header = () => {
 
   const langPrefix = language === 'fr' || language === 'es' ? `/${language}` : '';
 
+  const legalRoutes = [
+    '/legal-notice',
+    '/terms-and-conditions',
+    '/privacy-policy',
+    '/cookies-policy',
+  ];
+
+  const normalizedPath = pathname.replace(/^\/(fr|es)(?=\/|$)/, '').replace(/\/+$/, '') || '/';
+
+  const isLegalPage = legalRoutes.includes(normalizedPath);
+
+  const isHeaderScrolled = isScrolled || isLegalPage;
+
   const localizedPath = (path: string) =>
     path === '/' ? langPrefix || '/' : `${langPrefix}${path}`;
 
@@ -51,7 +64,7 @@ const Header = () => {
   }, []);
 
   return (
-    <header className={`header ${isScrolled ? 'is-scrolled' : ''}`}>
+    <header className={`header ${isHeaderScrolled ? 'is-scrolled' : ''}`}>
       <div className="header-container mx-auto max-w-8xl px-4 lg:px-8">
         {/* DESKTOP LEFT NAVIGATION */}
         <nav className="header-desktop-nav header-desktop-nav-left">
@@ -80,7 +93,7 @@ const Header = () => {
             src={
               isMenuOpen
                 ? '/images/header/main-logo.svg'
-                : isScrolled
+                : isHeaderScrolled
                   ? '/images/header/main-logo-blue.svg'
                   : '/images/header/main-logo.svg'
             }
