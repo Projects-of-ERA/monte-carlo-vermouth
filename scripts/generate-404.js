@@ -24,6 +24,11 @@ html = html
   .replace(/<link\b(?=[^>]*\brel=["']alternate["'])(?=[^>]*\bhreflang=)[^>]*>/gi, '')
   .replace(/<script\b(?=[^>]*\bid=["']mc-json-ld["'])[^>]*>[\s\S]*?<\/script>/gi, '');
 
+// Remove empty SEO section comments and extra blank lines.
+html = html
+  .replace(/<!--\s*(CANONICAL|HREFLANG|BASIC SEO|OPEN GRAPH|TWITTER \/ X)\s*-->/gi, '')
+  .replace(/^[ \t]*\r?\n(?:[ \t]*\r?\n)+/gm, '\n');
+
 html = html.replace(
   /<\/head>/i,
   `  <title>404 - Page Not Found | Monte Carlo Vermouth</title>
