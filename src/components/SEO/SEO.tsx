@@ -27,12 +27,36 @@ interface SeoRoute {
 /* SEO ROUTES */
 const routes: SeoRoute[] = [
   // STATIC PAGES
-  { path: '/', key: 'home' },
-  { path: '/story', key: 'story' },
-  { path: '/vermouth', key: 'vermouth' },
-  { path: '/mixology', key: 'mixology' },
-  { path: '/products', key: 'products' },
-  { path: '/news', key: 'news' },
+  {
+    path: '/',
+    key: 'home',
+    image: DEFAULT_IMAGE,
+  },
+  {
+    path: '/story',
+    key: 'story',
+    image: DEFAULT_IMAGE,
+  },
+  {
+    path: '/vermouth',
+    key: 'vermouth',
+    image: '/images/VermouthPage/hero/vermouth-hero.png',
+  },
+  {
+    path: '/mixology',
+    key: 'mixology',
+    image: '/images/MixologyPage/hero/mixology-hero.png',
+  },
+  {
+    path: '/products',
+    key: 'products',
+    image: '/images/ProductPage/hero/product-hero.png',
+  },
+  {
+    path: '/news',
+    key: 'news',
+    image: DEFAULT_IMAGE,
+  },
 
   // PRODUCTS
   {
@@ -152,25 +176,35 @@ const SEO = () => {
 
     // UNKNOWN ROUTES / 404
     if (!route) {
-      document.title = t('seo.notFound.title', {
+      const title = t('seo.notFound.title', {
         lng: language,
         defaultValue: `Page Not Found | ${SITE_NAME}`,
       });
 
-      updateMeta(
-        'name',
-        'description',
-        t('seo.notFound.description', {
-          lng: language,
-          defaultValue: 'The requested page could not be found.',
-        }),
-      );
+      const description = t('seo.notFound.description', {
+        lng: language,
+        defaultValue: 'The requested page could not be found.',
+      });
 
+      document.title = title;
+
+      updateMeta('name', 'description', description);
       updateMeta('name', 'robots', 'noindex, follow');
 
+      // REMOVE CANONICAL & HREFLANG
       document.querySelector('link[rel="canonical"]')?.remove();
+
       document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => {
         link.remove();
+      });
+
+      // REMOVE PREVIOUS PAGE SOCIAL METADATA
+      document.querySelectorAll('meta[property^="og:"]').forEach((meta) => {
+        meta.remove();
+      });
+
+      document.querySelectorAll('meta[name^="twitter:"]').forEach((meta) => {
+        meta.remove();
       });
 
       return;

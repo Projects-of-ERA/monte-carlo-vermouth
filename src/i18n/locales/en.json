@@ -392,6 +392,10 @@
     "deniedDescription": "You must be of legal drinking age in your country or region to enter this website.",
     "back": "Back"
   },
+  "notFound": {
+    "description": "Page not found",
+    "backHome": "Back to Home Page"
+  },
 
   "legalPages": {
     "legalNotice": {

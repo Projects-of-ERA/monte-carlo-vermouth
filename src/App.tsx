@@ -13,6 +13,8 @@ import ProductsDetailPage from './pages/ProductsDetailPage/ProductsDetailPage';
 import NewsDetailPage from './pages/NewsDetailPage/NewsDetailPage';
 import LegalPage from './pages/LegalPage/LegalPage';
 import SEO from './components/SEO/SEO';
+import JsonLd from './components/SEO/JsonLd';
+import NotFoundPage from './pages/NotFoundPage/NotFoundPage';
 
 import OrderNowButton from './components/OrderNowButton/OrderNowButton';
 import CartDrawer from './components/Cart/CartDrawer';
@@ -27,6 +29,7 @@ function App() {
       <AgeVerificationProvider>
         <ScrollToTop />
         <SEO />
+        <JsonLd />
 
         <Header />
 
@@ -48,7 +51,7 @@ function App() {
             </Route>
           ))}
 
-          <Route path="*" element={<h1>404 — Page Not Found</h1>} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
 
         <Footer />

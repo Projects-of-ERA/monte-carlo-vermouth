@@ -610,6 +610,10 @@
     "deniedDescription": "Debes tener la edad legal para consumir alcohol en tu país o región para acceder a este sitio web.",
     "back": "Volver"
   },
+  "notFound": {
+    "description": "Página no encontrada",
+    "backHome": "Volver al inicio"
+  },
 
   "legalPages": {
     "legalNotice": {

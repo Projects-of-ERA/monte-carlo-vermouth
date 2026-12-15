@@ -21,6 +21,19 @@ const Header = () => {
 
   const langPrefix = language === 'fr' || language === 'es' ? `/${language}` : '';
 
+  // const legalRoutes = [
+  //   '/legal-notice',
+  //   '/terms-and-conditions',
+  //   '/privacy-policy',
+  //   '/cookies-policy',
+  // ];
+
+  // const normalizedPath = pathname.replace(/^\/(fr|es)(?=\/|$)/, '').replace(/\/+$/, '') || '/';
+
+  // const isLegalPage = legalRoutes.includes(normalizedPath);
+
+  // const isHeaderScrolled = isScrolled || isLegalPage;
+
   const legalRoutes = [
     '/legal-notice',
     '/terms-and-conditions',
@@ -28,11 +41,36 @@ const Header = () => {
     '/cookies-policy',
   ];
 
+  const validRoutes = [
+    '/',
+    '/story',
+    '/vermouth',
+    '/mixology',
+    '/products',
+    '/news',
+
+    // PRODUCTS
+    '/products/bianco-white-vermouth',
+    '/products/rosso-red-vermouth',
+
+    // NEWS
+    '/news/wine-paris-2026',
+    '/news/merry-christmas-from-monte-carlo-vermouth',
+    '/news/from-bitter-tincture-to-sweet-trendsetter',
+    '/news/monte-carlo-vermouth-available-online',
+    '/news/chalet-monte-carlo-vermouth',
+    '/news/monte-carlo-vermouth-living-wall',
+
+    // LEGAL PAGES
+    ...legalRoutes,
+  ];
+
   const normalizedPath = pathname.replace(/^\/(fr|es)(?=\/|$)/, '').replace(/\/+$/, '') || '/';
 
   const isLegalPage = legalRoutes.includes(normalizedPath);
+  const isNotFoundPage = !validRoutes.includes(normalizedPath);
 
-  const isHeaderScrolled = isScrolled || isLegalPage;
+  const isHeaderScrolled = isScrolled || isLegalPage || isNotFoundPage;
 
   const localizedPath = (path: string) =>
     path === '/' ? langPrefix || '/' : `${langPrefix}${path}`;

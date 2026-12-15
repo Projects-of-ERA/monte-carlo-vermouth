@@ -35,62 +35,6 @@ const locales = {
 /* IMAGE HELPERS */
 const imageExists = (image) => fs.existsSync(path.join(PUBLIC_DIR, image.replace(/^\/+/, '')));
 
-const getHeroImage = (pageFolder) => {
-  const pageDir = path.join(PUBLIC_DIR, 'images', pageFolder);
-
-  if (!fs.existsSync(pageDir)) {
-    console.warn(`Hero folder not found: ${pageFolder}`);
-    return DEFAULT_IMAGE;
-  }
-
-  const images = [];
-
-  const scan = (directory) => {
-    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
-      const fullPath = path.join(directory, entry.name);
-
-      if (entry.isDirectory()) {
-        scan(fullPath);
-      } else if (/\.(webp|png|jpe?g)$/i.test(entry.name)) {
-        const relative = path.relative(pageDir, fullPath).replace(/\\/g, '/');
-
-        if (/(^|\/)hero(\/|[-_.])/i.test(relative)) {
-          images.push({
-            path: fullPath,
-            relative,
-          });
-        }
-      }
-    }
-  };
-
-  scan(pageDir);
-
-  const score = (image) => {
-    const name = image.relative.toLowerCase();
-
-    let value = 0;
-
-    if (name.includes('/hero/')) value += 10;
-    if (name.includes('hero')) value += 5;
-    if (/desk|desktop/.test(name)) value += 4;
-    if (name.endsWith('.webp')) value += 2;
-
-    if (/mobile|mob|tablet|laptop/.test(name)) value -= 10;
-
-    return value;
-  };
-
-  images.sort((a, b) => score(b) - score(a));
-
-  if (!images.length) {
-    console.warn(`No hero image found in: ${pageFolder}`);
-    return DEFAULT_IMAGE;
-  }
-
-  return `/${path.relative(PUBLIC_DIR, images[0].path).replace(/\\/g, '/')}`;
-};
-
 /* STATIC ROUTES */
 const staticRoutes = [
   {
@@ -101,22 +45,22 @@ const staticRoutes = [
   {
     path: '/story',
     key: 'story',
-    image: getHeroImage('StoryPage'),
+    image: DEFAULT_IMAGE,
   },
   {
     path: '/vermouth',
     key: 'vermouth',
-    image: getHeroImage('VermouthPage'),
+    image: '/images/VermouthPage/hero/vermouth-hero.png',
   },
   {
     path: '/mixology',
     key: 'mixology',
-    image: getHeroImage('MixologyPage'),
+    image: '/images/MixologyPage/hero/mixology-hero.png',
   },
   {
     path: '/products',
     key: 'products',
-    image: getHeroImage('ProductPage'),
+    image: '/images/ProductPage/hero/product-hero.png',
   },
   {
     path: '/news',

@@ -611,6 +611,10 @@
     "deniedDescription": "Vous devez avoir atteint l'âge légal pour consommer de l'alcool dans votre pays ou région pour accéder à ce site.",
     "back": "Retour"
   },
+  "notFound": {
+    "description": "Page introuvable",
+    "backHome": "Retour à l'accueil"
+  },
 
   "legalPages": {
     "legalNotice": {
