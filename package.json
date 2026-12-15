@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "postbuild": "node scripts/generate-seo-pages.js && node scripts/generate-json-ld.js && node scripts/generate-sitemap.js",
+    "postbuild": "node scripts/generate-seo-pages.js && node scripts/generate-json-ld.js && node scripts/generate-sitemap.js && node scripts/generate-404.js",
     "lint": "eslint .",
     "preview": "vite preview"
   },
