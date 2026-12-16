@@ -52,7 +52,7 @@ const StoryRoses = () => {
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
-              src="/images/StoryPage/roses/roses-bottle.png"
+              src="/images/StoryPage/roses/roses-bottle.webp"
               alt="Monte Carlo Vermouth Rosé bottle"
               className="story-roses-image"
               loading="lazy"

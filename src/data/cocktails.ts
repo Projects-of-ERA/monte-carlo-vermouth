@@ -19,7 +19,7 @@ export const cocktails: Cocktail[] = [
       'mixologyDrinks.cocktails.pearDrop.recipe.3',
     ],
     methodKey: 'mixologyDrinks.cocktails.pearDrop.method',
-    image: '/images/MixologyPage/drinks/pear-drop.png',
+    image: '/images/MixologyPage/drinks/pear-drop.webp',
   },
   {
     id: 'parlour-game',
@@ -33,7 +33,7 @@ export const cocktails: Cocktail[] = [
       'mixologyDrinks.cocktails.parlourGame.recipe.4',
     ],
     methodKey: 'mixologyDrinks.cocktails.parlourGame.method',
-    image: '/images/MixologyPage/drinks/parlour-game.png',
+    image: '/images/MixologyPage/drinks/parlour-game.webp',
   },
   {
     id: 'cote-dazur-cobbler',
@@ -47,7 +47,7 @@ export const cocktails: Cocktail[] = [
       'mixologyDrinks.cocktails.coteDazurCobbler.recipe.4',
     ],
     methodKey: 'mixologyDrinks.cocktails.coteDazurCobbler.method',
-    image: '/images/MixologyPage/drinks/cote-dazur-cobbler.png',
+    image: '/images/MixologyPage/drinks/cote-dazur-cobbler.webp',
   },
   {
     id: 'monte-carlo-spritz',
@@ -60,7 +60,7 @@ export const cocktails: Cocktail[] = [
       'mixologyDrinks.cocktails.monteCarloSpritz.recipe.3',
     ],
     methodKey: 'mixologyDrinks.cocktails.monteCarloSpritz.method',
-    image: '/images/MixologyPage/drinks/monte-carlo-spritz.png',
+    image: '/images/MixologyPage/drinks/monte-carlo-spritz.webp',
   },
   {
     id: 'cherry-blossom',
@@ -74,6 +74,6 @@ export const cocktails: Cocktail[] = [
       'mixologyDrinks.cocktails.cherryBlossom.recipe.4',
     ],
     methodKey: 'mixologyDrinks.cocktails.cherryBlossom.method',
-    image: '/images/MixologyPage/drinks/cherry-blossom.png',
+    image: '/images/MixologyPage/drinks/cherry-blossom.webp',
   },
 ];

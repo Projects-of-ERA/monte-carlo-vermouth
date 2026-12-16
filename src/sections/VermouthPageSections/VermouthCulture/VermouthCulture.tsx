@@ -78,7 +78,7 @@ const VermouthCulture = () => {
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
-              src="/images/VermouthPage/culture/monaco.png"
+              src="/images/VermouthPage/culture/monaco.webp"
               alt="Historic architecture of Monaco with a grand staircase and palm trees"
               className="vermouth-culture-image"
               loading="lazy"
@@ -100,7 +100,7 @@ const VermouthCulture = () => {
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
-              src="/images/VermouthPage/culture/craft.png"
+              src="/images/VermouthPage/culture/craft.webp"
               alt="Monte Carlo Vermouth Rosé bottle in a wicker basket"
               className="vermouth-culture-image"
               loading="lazy"

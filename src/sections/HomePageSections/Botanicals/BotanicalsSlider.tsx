@@ -12,19 +12,19 @@ const slides = [
     id: 'premium-grapes',
     titleKey: 'botanicals.slider.premiumGrapes.title',
     textKey: 'botanicals.slider.premiumGrapes.text',
-    image: '/images/HomePage/botanicals/grapes.png',
+    image: '/images/HomePage/botanicals/grapes.webp',
   },
   {
     id: 'botanicals',
     titleKey: 'botanicals.slider.botanicals.title',
     textKey: 'botanicals.slider.botanicals.text',
-    image: '/images/HomePage/botanicals/botanicals-slide.png',
+    image: '/images/HomePage/botanicals/botanicals-slide.webp',
   },
   {
     id: 'monegasque-roses',
     titleKey: 'botanicals.slider.monegasqueRoses.title',
     textKey: 'botanicals.slider.monegasqueRoses.text',
-    image: '/images/HomePage/botanicals/roses.png',
+    image: '/images/HomePage/botanicals/roses.webp',
   },
 ];
 

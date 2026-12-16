@@ -13,7 +13,7 @@ export const varietals: VarietalItem[] = [
     slug: 'bianco-white-vermouth',
     name: 'Bianco',
     typeKey: 'varietals.whiteVermouth',
-    image: '/images/HomePage/varietals/bianco.png',
+    image: '/images/HomePage/varietals/bianco.webp',
     alt: 'Monte Carlo Bianco Vermouth',
   },
   {
@@ -21,7 +21,7 @@ export const varietals: VarietalItem[] = [
     slug: 'rosso-red-vermouth',
     name: 'Rosso',
     typeKey: 'varietals.redVermouth',
-    image: '/images/HomePage/varietals/rosso.png',
+    image: '/images/HomePage/varietals/rosso.webp',
     alt: 'Monte Carlo Rosso Vermouth',
   },
 ];

@@ -71,7 +71,7 @@ const VermouthTasting = () => {
         {/* BACKGROUND */}
         <div className="vermouth-tasting-background">
           <motion.img
-            src="/images/VermouthPage/tasting/tasting.png"
+            src="/images/VermouthPage/tasting/tasting.webp"
             alt=""
             className="vermouth-tasting-image"
             loading="lazy"
@@ -80,7 +80,6 @@ const VermouthTasting = () => {
             viewport={{ once: true, amount: 0.4 }}
             transition={{
               duration: 2.5,
-              delay: 0.4,
               ease: [0.22, 1, 0.36, 1],
             }}
           />

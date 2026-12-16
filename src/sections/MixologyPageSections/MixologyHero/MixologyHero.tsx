@@ -15,7 +15,7 @@ const MixologyHero = () => {
       {/* BACKGROUND */}
       <div className="mixology-hero-background">
         <motion.img
-          src="/images/MixologyPage/hero/mixology-hero.png"
+          src="/images/MixologyPage/hero/mixology-hero.webp"
           alt="Monte Carlo Vermouth mixology"
           className="mixology-hero-image"
           initial={{ scale: 1.08 }}

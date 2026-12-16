@@ -22,7 +22,7 @@ const Botanicals = () => {
           {/* LEFT */}
           <div className="botanicals-left overflow-hidden">
             <motion.img
-              src="/images/HomePage/botanicals/botanicals.png"
+              src="/images/HomePage/botanicals/botanicals.webp"
               alt="botanicals-image"
               className="botanicals-image"
               initial={{ opacity: 0, scale: 1.05 }}

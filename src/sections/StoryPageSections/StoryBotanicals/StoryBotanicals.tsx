@@ -94,7 +94,7 @@ const StoryBotanicals = () => {
                 ease: [0.22, 1, 0.36, 1],
               }}>
               <img
-                src="/images/StoryPage/botanicals/botanicals.png"
+                src="/images/StoryPage/botanicals/botanicals.webp"
                 alt="Monte Carlo Vermouth botanicals"
                 className="story-botanicals-image"
                 loading="lazy"
@@ -139,7 +139,7 @@ const StoryBotanicals = () => {
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
-              src="/images/StoryPage/botanicals/botanicals.png"
+              src="/images/StoryPage/botanicals/botanicals.webp"
               alt="Monte Carlo Vermouth botanicals"
               className="story-botanicals-image"
               loading="lazy"

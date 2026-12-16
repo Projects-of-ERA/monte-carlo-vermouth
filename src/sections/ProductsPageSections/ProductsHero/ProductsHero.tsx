@@ -17,11 +17,11 @@ const ProductsHero = () => {
         <picture>
           <source
             media="(max-width: 768px)"
-            srcSet="/images/ProductPage/hero/product-hero_mob.png"
+            srcSet="/images/ProductPage/hero/product-hero_mob.webp"
           />
 
           <motion.img
-            src="/images/ProductPage/hero/product-hero.png"
+            src="/images/ProductPage/hero/product-hero.webp"
             alt="Monte Carlo Vermouth products"
             className="product-hero-image"
             initial={{ scale: 1.08 }}

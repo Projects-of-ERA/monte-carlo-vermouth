@@ -19,7 +19,7 @@ const SITE_URL = (
 const SITE_NAME = 'Monte Carlo Vermouth';
 const LOGO = '/images/header/main-logo-white-bg.png';
 
-const DEFAULT_IMAGE = '/images/NewsPage/hero/news-hero.png';
+const DEFAULT_IMAGE = '/images/NewsPage/hero/news-hero.webp';
 
 const languages = ['en', 'fr', 'es'];
 

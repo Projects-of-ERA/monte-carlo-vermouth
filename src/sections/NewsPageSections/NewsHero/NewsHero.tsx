@@ -15,7 +15,7 @@ const NewsHero = () => {
       {/* BACKGROUND */}
       <div className="news-hero-background">
         <motion.img
-          src="/images/NewsPage/hero/news-hero.png"
+          src="/images/NewsPage/hero/news-hero.webp"
           alt="Monte Carlo Vermouth news"
           className="news-hero-image"
           initial={{ scale: 1.08 }}

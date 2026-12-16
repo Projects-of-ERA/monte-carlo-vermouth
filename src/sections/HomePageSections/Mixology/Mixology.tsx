@@ -56,7 +56,7 @@ const Mixology = () => {
       {/* FEATURE */}
       <div className="mixology-feature overflow-hidden">
         <motion.img
-          src="/images/HomePage/mixology/mixology.png"
+          src="/images/HomePage/mixology/mixology.webp"
           alt="Monte Carlo Vermouth mixology"
           className="mixology-feature-image"
           initial={{ scale: 1.08 }}

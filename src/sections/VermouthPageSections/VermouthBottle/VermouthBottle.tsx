@@ -129,7 +129,7 @@ const VermouthBottle = () => {
               ease: [0.22, 1, 0.36, 1],
             }}>
             <img
-              src="/images/VermouthPage/bottle/bottle.png"
+              src="/images/VermouthPage/bottle/bottle.webp"
               alt="Monte Carlo Vermouth Rosé crystal bottle"
               className="vermouth-bottle-image"
               loading="lazy"

@@ -22,7 +22,7 @@ const StoryGrapes = () => {
           ease: [0.22, 1, 0.36, 1],
         }}>
         <img
-          src="/images/StoryPage/grapes/piedmont.png"
+          src="/images/StoryPage/grapes/piedmont.webp"
           alt="Piedmont vineyards"
           className="story-grapes-image"
           loading="lazy"
@@ -86,7 +86,7 @@ const StoryGrapes = () => {
           ease: [0.22, 1, 0.36, 1],
         }}>
         <img
-          src="/images/StoryPage/grapes/grapes.png"
+          src="/images/StoryPage/grapes/grapes.webp"
           alt="Moscato d'Asti grapes"
           className="story-grapes-image"
           loading="lazy"

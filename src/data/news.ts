@@ -47,9 +47,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.wineParis2026.title',
     textKey: 'news.articles.wineParis2026.text',
-    image: '/images/HomePage/news/wine-paris-2026.png',
-    heroImage: '/images/NewsDetailPage/wine-paris-2026/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/wine-paris-2026/hero-mob.png',
+    image: '/images/HomePage/news/wine-paris-2026.webp',
+    heroImage: '/images/NewsDetailPage/wine-paris-2026/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/wine-paris-2026/hero-mob.webp',
     content: [
       {
         type: 'paragraph',
@@ -129,9 +129,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.merryChristmas.title',
     textKey: 'news.articles.merryChristmas.text',
-    image: '/images/HomePage/news/christmas.png',
-    heroImage: '/images/NewsDetailPage/merry-christmas/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/merry-christmas/hero-mob.png',
+    image: '/images/HomePage/news/christmas.webp',
+    heroImage: '/images/NewsDetailPage/merry-christmas/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/merry-christmas/hero-mob.webp',
     content: [
       {
         type: 'paragraph',
@@ -164,9 +164,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.bitterTincture.title',
     textKey: 'news.articles.bitterTincture.text',
-    image: '/images/HomePage/news/from-bitter.png',
-    heroImage: '/images/NewsDetailPage/from-bitter/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/from-bitter/hero-mob.png',
+    image: '/images/HomePage/news/from-bitter.webp',
+    heroImage: '/images/NewsDetailPage/from-bitter/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/from-bitter/hero-mob.webp',
     content: [
       {
         type: 'paragraph',
@@ -365,9 +365,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.availableOnline.title',
     textKey: 'news.articles.availableOnline.text',
-    image: '/images/HomePage/news/available-online.png',
-    heroImage: '/images/NewsDetailPage/available-online/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/available-online/hero-mob.png',
+    image: '/images/HomePage/news/available-online.webp',
+    heroImage: '/images/NewsDetailPage/available-online/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/available-online/hero-mob.webp',
     content: [
       {
         type: 'paragraph',
@@ -396,9 +396,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.chalet.title',
     textKey: 'news.articles.chalet.text',
-    image: '/images/HomePage/news/chalet.png',
-    heroImage: '/images/NewsDetailPage/chalet/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/chalet/hero-mob.png',
+    image: '/images/HomePage/news/chalet.webp',
+    heroImage: '/images/NewsDetailPage/chalet/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/chalet/hero-mob.webp',
     content: [
       {
         type: 'paragraph',
@@ -439,9 +439,9 @@ export const news: NewsItem[] = [
     },
     titleKey: 'news.articles.livingWall.title',
     textKey: 'news.articles.livingWall.text',
-    image: '/images/HomePage/news/living-wall.png',
-    heroImage: '/images/NewsDetailPage/living-wall/hero.png',
-    heroMobileImage: '/images/NewsDetailPage/living-wall/hero-mob.png',
+    image: '/images/HomePage/news/living-wall.webp',
+    heroImage: '/images/NewsDetailPage/living-wall/hero.webp',
+    heroMobileImage: '/images/NewsDetailPage/living-wall/hero-mob.webp',
     content: [
       {
         type: 'paragraph',

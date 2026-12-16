@@ -5,7 +5,7 @@ import { useLocation } from 'react-router-dom';
 const SITE_URL = 'https://monte-carlo-vermouth.vercel.app';
 const SITE_NAME = 'Monte Carlo Vermouth';
 
-const DEFAULT_IMAGE = '/images/NewsPage/hero/news-hero.png';
+const DEFAULT_IMAGE = '/images/NewsPage/hero/news-hero.webp';
 
 const languages = ['en', 'fr', 'es'] as const;
 
@@ -40,17 +40,17 @@ const routes: SeoRoute[] = [
   {
     path: '/vermouth',
     key: 'vermouth',
-    image: '/images/VermouthPage/hero/vermouth-hero.png',
+    image: '/images/VermouthPage/hero/vermouth-hero.webp',
   },
   {
     path: '/mixology',
     key: 'mixology',
-    image: '/images/MixologyPage/hero/mixology-hero.png',
+    image: '/images/MixologyPage/hero/mixology-hero.webp',
   },
   {
     path: '/products',
     key: 'products',
-    image: '/images/ProductPage/hero/product-hero.png',
+    image: '/images/ProductPage/hero/product-hero.webp',
   },
   {
     path: '/news',
@@ -74,37 +74,37 @@ const routes: SeoRoute[] = [
   {
     path: '/news/wine-paris-2026',
     key: 'article.wineParis2026',
-    image: '/images/NewsDetailPage/wine-paris-2026/hero.png',
+    image: '/images/NewsDetailPage/wine-paris-2026/hero.webp',
     type: 'article',
   },
   {
     path: '/news/merry-christmas-from-monte-carlo-vermouth',
     key: 'article.merryChristmas',
-    image: '/images/NewsDetailPage/merry-christmas/hero.png',
+    image: '/images/NewsDetailPage/merry-christmas/hero.webp',
     type: 'article',
   },
   {
     path: '/news/from-bitter-tincture-to-sweet-trendsetter',
     key: 'article.bitterTincture',
-    image: '/images/NewsDetailPage/from-bitter/hero.png',
+    image: '/images/NewsDetailPage/from-bitter/hero.webp',
     type: 'article',
   },
   {
     path: '/news/monte-carlo-vermouth-available-online',
     key: 'article.availableOnline',
-    image: '/images/NewsDetailPage/available-online/hero.png',
+    image: '/images/NewsDetailPage/available-online/hero.webp',
     type: 'article',
   },
   {
     path: '/news/chalet-monte-carlo-vermouth',
     key: 'article.chalet',
-    image: '/images/NewsDetailPage/chalet/hero.png',
+    image: '/images/NewsDetailPage/chalet/hero.webp',
     type: 'article',
   },
   {
     path: '/news/monte-carlo-vermouth-living-wall',
     key: 'article.livingWall',
-    image: '/images/NewsDetailPage/living-wall/hero.png',
+    image: '/images/NewsDetailPage/living-wall/hero.webp',
     type: 'article',
   },
 

@@ -21,7 +21,7 @@ const VermouthHero = () => {
       {/* BACKGROUND */}
       <div className="vermouth-hero-background">
         <motion.img
-          src="/images/VermouthPage/hero/vermouth-hero.png"
+          src="/images/VermouthPage/hero/vermouth-hero.webp"
           alt="vermouth-hero"
           className="vermouth-hero-image"
           initial={{ scale: 1.08 }}

@@ -25,10 +25,10 @@ const StoryHero = () => {
       {/* BACKGROUND */}
       <div className="story-hero-background">
         <picture>
-          <source media="(max-width: 640px)" srcSet="/images/StoryPage/hero/story-hero_mob.png" />
+          <source media="(max-width: 640px)" srcSet="/images/StoryPage/hero/story-hero_mob.webp" />
 
           <motion.img
-            src="/images/StoryPage/hero/story-hero.png"
+            src="/images/StoryPage/hero/story-hero.webp"
             alt="story-hero"
             className="story-hero-image"
             initial={{ scale: 1.08 }}

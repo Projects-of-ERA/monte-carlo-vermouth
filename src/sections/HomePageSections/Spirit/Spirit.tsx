@@ -88,7 +88,7 @@ const Spirit = () => {
               delay: 0.2,
               ease: [0.22, 1, 0.36, 1],
             }}>
-            <img src="/images/HomePage/spirit/bottle.png" alt="Monte Carlo Vermouth" />
+            <img src="/images/HomePage/spirit/bottle.webp" alt="Monte Carlo Vermouth" />
           </motion.div>
         </div>
       </div>

@@ -10,27 +10,27 @@ const cocktails = [
   {
     id: 'monte-carlo-spritz',
     title: 'Monte-Carlo Spritz',
-    image: '/images/HomePage/craftsmanship/spritz.png',
+    image: '/images/HomePage/craftsmanship/spritz.webp',
   },
   {
     id: 'cherry-blossom',
     title: 'Cherry Blossom',
-    image: '/images/HomePage/craftsmanship/cherry.png',
+    image: '/images/HomePage/craftsmanship/cherry.webp',
   },
   {
     id: 'cote-dazur-cobbler',
     title: 'Côte d’Azur Cobbler',
-    image: '/images/HomePage/craftsmanship/cobbler.png',
+    image: '/images/HomePage/craftsmanship/cobbler.webp',
   },
   {
     id: 'parlour-game',
     title: 'Parlour Game',
-    image: '/images/HomePage/craftsmanship/parlour.png',
+    image: '/images/HomePage/craftsmanship/parlour.webp',
   },
   {
     id: 'pear-drop',
     title: 'Pear Drop',
-    image: '/images/HomePage/craftsmanship/pear.png',
+    image: '/images/HomePage/craftsmanship/pear.webp',
   },
 ];
 
